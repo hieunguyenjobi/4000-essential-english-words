@@ -44,7 +44,32 @@ npx netlify deploy --dir=. --prod
 - Story mode, Unit Test, streak, XP, multi-profile
 - **Kiểm thử app** trong Cài đặt (audit 6 sách + FSRS + hồ sơ)
 
-**Version:** 3.5.1
+**Version:** 3.7.0
+
+### Thay đổi 3.7.0 (các phần của unit: tích đã xong)
+- **Mỗi unit có 10 phần** hiển thị trạng thái ngay trên Unit hub: Flashcard, Story, Quiz, 6 kỹ năng luyện tập (gõ từ, nghe và gõ, điền vào truyện, điền từ vào câu, sắp xếp câu, viết câu) và Unit Test. Phần đã xong đổi màu và có dấu **✓ Đã xong** (không chỉ dựa vào màu); phần đầu tiên chưa xong được gợi ý **Tiếp theo** (thứ tự gợi ý, không khóa). Dòng đầu hiện "x/10 phần đã xong".
+- **Tiêu chí "xong":** Quiz và từng kỹ năng luyện tập: một lượt của unit đạt **≥ 90%** chính xác và có ít nhất 5 câu (Review Today, Unit Test và flashcard không tính); Story: đã mở; Flashcard: đã gặp đủ 20 từ (suy ra từ tiến độ có sẵn nên người dùng cũ được tính ngay); Unit Test: đã đạt (ngưỡng 80% của bài test giữ nguyên).
+- **"Đã xong" khác "đã thuộc":** từ vẫn đến hạn ôn bình thường; thông báo khi hoàn thành mọi phần nhắc điều này.
+- Danh sách Unit hiện thêm "✓ x/10" cho unit đã có phần xong. Cờ từng phần được lưu theo sách và hồ sơ (một số nguyên nhỏ cho mỗi unit), đồng bộ cloud và nhập/xuất, gộp bằng phép OR từng bit (không bao giờ mất dấu tích); đặt lại tiến độ sẽ xóa.
+- Kiểm thử: `tests/unit-parts.test.js`.
+
+### Thay đổi 3.6.2
+- **Hạn chờ khi nạp dữ liệu làm giàu (4 giây):** trước đây app chờ file làm giàu xong mới mở sách; nếu mạng treo (không báo lỗi) việc mở Book 1 có thể bị chậm. Nay quá 4 giây sẽ học tiếp không có phần làm giàu.
+
+### Thay đổi 3.6.1
+- **Sửa trình bày mục "Xem thêm về từ này":** các từ đồng/trái nghĩa và gia đình từ nay hiện thành một dòng có **dấu phẩy** (`scared, frightened`), câu ví dụ nằm ở dòng riêng dưới cụm từ. Trước đó việc tách các mục dựa vào CSS nên có thể bị dính chữ.
+
+### Thay đổi 3.6.0 (V4.1, lát cắt đầu: dữ liệu làm giàu)
+- **Nạp dữ liệu làm giàu** (tùy chọn, mỗi sách một file `data-enrich-bookN.js`, cấu hình trong `BOOKS[].enrich`): tải lỗi không ảnh hưởng việc học; mỗi mục được làm sạch khi nạp.
+- **`data-enrich-book1.js`: Book 1, Unit 1 (20 từ)** gồm cụm đi kèm, đồng/trái nghĩa, gia đình từ, mẫu câu, nghĩa khác, ghi chú phân biệt từ gần nghĩa. **Bản nháp do AI soạn, chưa được người duyệt**; chưa có nghĩa tiếng Việt cho cụm từ.
+- **Mặt sau flashcard:** mục thu gọn "Xem thêm về từ này" (bấm vào không làm lật thẻ; nghĩa tiếng Việt chỉ hiện ở giao diện tiếng Việt).
+- **Hai dạng bài mới** cho từ có dữ liệu (từ box 3/4 trở lên): *Word formation* ("Which word is the noun form of …?") và *Complete the collocation*. Dạng thứ hai có thể có đáp án nhiễu cũng đúng với từ chưa có dữ liệu (xem `docs/DATA_SCHEMA.md`); phản hồi luôn liệt kê các cụm quen thuộc.
+- Kiểm thử: `tests/enrichment.test.js`.
+
+### Thay đổi 3.5.2 (sửa lỗi dữ liệu)
+- **Sửa khoảng 300 chuỗi bị hỏng kiểu OCR** trong định nghĩa và câu ví dụ (chữ bị tách/dính, ký tự rác ở đầu câu, dấu cách thừa trong dạng rút gọn); Book 4–6 bị nhiều nhất. Danh sách sửa nằm ở `tools/data-fixes.json` để rà lại từng dòng; xem `docs/data-fixes-report.md`.
+- `tools/validate-data.js` có thêm quy tắc chất lượng văn bản (mảnh từ bị tách, chữ dính, dấu câu sai, ký tự lạ…) để lỗi kiểu này không quay lại. **Lưu ý:** bộ quy tắc không dùng từ điển nên chỉ bắt được khoảng 78% lỗi của dữ liệu gốc; dữ liệu chưa được người biên tập đọc lại toàn bộ.
+- Lưu ý bản quyền: phần đầu mỗi `data-book*.js` ghi nguồn dữ liệu là bộ sách *4000 Essential English Words* (Paul Nation, Compass Publishing) — định nghĩa và câu ví dụ gốc theo sách. Hãy cân nhắc quyền sử dụng trước khi đưa app lên nơi công khai.
 
 ### Thay đổi 3.5.1 (chuẩn bị nền: lỗi, đồng bộ, dữ liệu)
 - **Nhật ký ghi thêm thông tin lỗi** (chỉ khi trả lời sai hoặc dùng gợi ý): loại lỗi (`wrong` nhầm sang từ khác, `form` sai dạng, `spell` sai 1 ký tự, `order` xếp sai câu, `use` dùng sai trong câu, `giveup`), từ bị chọn nhầm, đáp án đã gõ/chọn (cắt 30 ký tự) và số lần dùng gợi ý. Chỉ nằm trên thiết bị như phần nhật ký còn lại; file CSV xuất cho công cụ tối ưu **không đổi cột**.
@@ -198,6 +223,9 @@ node tests/run.js        # hoặc: npm test
 | `revlog-fsrs.test.js` | Nhật ký ôn tập (chunk, xoay vòng, khởi động lại, ghi đồng thời, xuất CSV, xóa theo hồ sơ), kiểm tra tham số FSRS, ghi nhật ký từ `updateProgress` |
 | `errors-cloud.test.js` | Thông tin lỗi trong nhật ký, cặp từ hay nhầm → đáp án nhiễu, loại lỗi khi gõ, chặn kích thước đồng bộ cloud |
 | `data-schema.test.js` | Lược đồ dữ liệu v2 và `tools/validate-data.js` |
+| `data-fixes.test.js` | Danh sách sửa lỗi dữ liệu đã áp dụng đầy đủ, không mất từ mục tiêu, không còn chuỗi lỗi cũ |
+| `enrichment.test.js` | Làm sạch/gộp dữ liệu làm giàu, hiển thị mặt sau thẻ, hai dạng bài mới, điều kiện thêm vào vòng ôn |
+| `unit-parts.test.js` | Tích phần đã xong (ngưỡng 90%), gợi ý bước tiếp theo, làm sạch/gộp/đồng bộ cờ, giao diện Unit hub |
 | `smoke.test.js` | `app.js` nạp được dưới DOM giả |
 
 Lưu ý:

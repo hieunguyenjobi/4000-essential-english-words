@@ -1,10 +1,11 @@
 {
   "name": "4000-essentials-english-words",
-  "version": "3.5.1",
+  "version": "3.7.0",
   "private": true,
   "description": "App học từ vựng tiếng Anh (static PWA). Không cần cài thư viện; chỉ cần Node.js để chạy kiểm thử.",
   "scripts": {
     "test": "node tests/run.js",
-    "validate-data": "node tools/validate-data.js --strict"
+    "validate-data": "node tools/validate-data.js --strict",
+    "apply-data-fixes": "node tools/apply-data-fixes.js"
   }
 }

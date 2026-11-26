@@ -298,21 +298,23 @@
               <span class="progress__fill" id="unit-hub-progress-fill" style="width:0%"></span>
             </div>
             <p class="muted"><b id="unit-hub-mastered">0</b> / <b id="unit-hub-total">20</b> <span data-i18n="hub_mastered_words">từ đã thuộc</span> · <b id="unit-hub-due">0</b> <span data-i18n="hub_due_words">từ cần ôn</span></p>
+            <p class="unit-parts-line"><strong id="unit-parts-summary" aria-live="polite"></strong></p>
+            <p class="muted small" id="unit-parts-rule"></p>
           </div>
         </div>
 
         <div class="mode-grid">
-          <button class="mode-card glass" type="button" data-action="start-flashcard">
+          <button class="mode-card glass" type="button" data-action="start-flashcard" data-part="learn">
             <svg class="icon mode-card__icon" aria-hidden="true"><use href="#i-cards"/></svg>
             <strong data-i18n="hub_flashcard">Flashcard</strong>
             <span data-i18n="hub_flashcard_sub">Lật thẻ, tự đánh giá Again hoặc Good</span>
           </button>
-          <button class="mode-card glass" type="button" data-action="start-quiz">
+          <button class="mode-card glass" type="button" data-action="start-quiz" data-part="quiz">
             <svg class="icon mode-card__icon" aria-hidden="true"><use href="#i-quiz"/></svg>
             <strong data-i18n="hub_quiz">Quiz</strong>
             <span data-i18n="hub_quiz_sub">Tự thích ứng: từ càng vững, câu hỏi càng khó</span>
           </button>
-          <button class="mode-card glass" type="button" data-action="open-story">
+          <button class="mode-card glass" type="button" data-action="open-story" data-part="story">
             <svg class="icon mode-card__icon" aria-hidden="true"><use href="#i-book"/></svg>
             <strong data-i18n="hub_story">Story</strong>
             <span data-i18n="hub_story_sub">Đọc truyện, chạm vào từ để xem nghĩa</span>
@@ -324,33 +326,33 @@
           <p class="muted small" data-i18n="hub_practice_sub">Mỗi lượt 10 từ, ưu tiên từ đến hạn và từ mới</p>
         </div>
         <div class="practice-grid" id="practice-grid">
-          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="typing">
+          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="typing" data-part="typing">
             <strong data-i18n="practice_type">Gõ từ</strong>
             <span data-i18n="practice_type_sub">Nhớ · từ nghĩa hoặc định nghĩa</span>
           </button>
-          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="dictation">
+          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="dictation" data-part="dictation">
             <strong data-i18n="practice_listen">Nghe và gõ</strong>
             <span data-i18n="practice_listen_sub">Nhớ · nghe rồi viết đúng chính tả</span>
           </button>
-          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="story_cloze">
+          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="story_cloze" data-part="story_cloze">
             <strong data-i18n="practice_story">Điền vào truyện</strong>
             <span data-i18n="practice_story_sub">Hiểu · câu trích từ truyện</span>
           </button>
-          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="cloze_t">
+          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="cloze_t" data-part="cloze_t">
             <strong data-i18n="practice_cloze">Điền từ vào câu</strong>
             <span data-i18n="practice_cloze_sub">Vận dụng · tự gõ đúng dạng từ</span>
           </button>
-          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="unscramble">
+          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="unscramble" data-part="unscramble">
             <strong data-i18n="practice_order">Sắp xếp câu</strong>
             <span data-i18n="practice_order_sub">Vận dụng · ghép từ thành câu</span>
           </button>
-          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="write">
+          <button class="practice-btn glass" type="button" data-action="start-practice" data-ptype="write" data-part="write">
             <strong data-i18n="practice_write">Viết câu</strong>
             <span data-i18n="practice_write_sub">Vận dụng · tự viết, so câu mẫu</span>
           </button>
         </div>
 
-        <button class="test-card glass" type="button" id="unit-test-card" data-action="start-test" data-passed="false">
+        <button class="test-card glass" type="button" id="unit-test-card" data-action="start-test" data-passed="false" data-part="test">
           <svg class="icon mode-card__icon" aria-hidden="true"><use href="#i-check"/></svg>
           <strong data-i18n="hub_test">Unit Test</strong>
           <span data-i18n="hub_test_sub">Mỗi từ một câu, trộn Nhớ, Hiểu và Vận dụng</span>
@@ -411,6 +413,7 @@
                 <p class="fc-label" data-i18n="fc_examples">Examples (bấm câu để nghe)</p>
                 <div class="example-list" id="fc-more-list"></div>
                 <p class="fc-vi" id="fc-vi">Nghĩa tiếng Việt</p>
+                <div class="fc-extra" id="fc-extra" hidden></div>
               </div>
             </div>
           </div>
@@ -1063,6 +1066,7 @@
         <span class="unit-card__pct"><b class="unit-card__mastered">0</b>/<span class="unit-card__total">20</span> <span class="uc-words">từ</span> · <b class="unit-card__percent">0%</b></span>
       </span>
       <span class="unit-card__due" hidden><b class="unit-card__due-count">0</b> <span class="uc-due">từ cần ôn</span>
+      <span class="unit-card__parts" hidden></span>
       <span class="unit-card__test" hidden><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> <span class="uc-test">Unit Test đạt</span> <b class="unit-card__test-score">0</b>%</span>
       <svg class="icon unit-card__lock" aria-hidden="true" hidden><use href="#i-lock"/></svg>
     </button>

@@ -1,0 +1,2384 @@
+{
+ "_comment": "Danh sách sửa lỗi chính tả/OCR trong dữ liệu (chữ bị tách, bị dính, ký tự rác ở đầu câu). Mỗi mục là một chuỗi gốc và chuỗi đã sửa; xem tools/apply-data-fixes.js.",
+ "fixes": [
+  {
+   "book": 1,
+   "id": "1-4",
+   "word": "arrive",
+   "field": "definition",
+   "from": "I iffm& To arrive is to get to or reach some place.",
+   "to": "To arrive is to get to or reach some place."
+  },
+  {
+   "book": 1,
+   "id": "1-9",
+   "word": "finally",
+   "field": "definition",
+   "from": "If something happens finally, it happens after a longtime or at the end.",
+   "to": "If something happens finally, it happens after a long time or at the end."
+  },
+  {
+   "book": 1,
+   "id": "2-5",
+   "word": "create",
+   "field": "example",
+   "from": "She created an igloo from blocks ofsnow.",
+   "to": "She created an igloo from blocks of snow."
+  },
+  {
+   "book": 1,
+   "id": "2-14",
+   "word": "project",
+   "field": "definition",
+   "from": "A project is a type of work that you do for school ora job.",
+   "to": "A project is a type of work that you do for school or a job."
+  },
+  {
+   "book": 1,
+   "id": "3-17",
+   "word": "suddenly",
+   "field": "definition",
+   "from": "JL If something happens suddenly, it happens quickly and unexpectedly.",
+   "to": "If something happens suddenly, it happens quickly and unexpectedly."
+  },
+  {
+   "book": 1,
+   "id": "5-16",
+   "word": "result",
+   "field": "example",
+   "from": "Asa result of all the rain, the man had to climb on the roof.",
+   "to": "As a result of all the rain, the man had to climb on the roof."
+  },
+  {
+   "book": 1,
+   "id": "10-20",
+   "word": "trouble",
+   "field": "definition",
+   "from": "Trouble is a problem ora difficulty.",
+   "to": "Trouble is a problem or a difficulty."
+  },
+  {
+   "book": 1,
+   "id": "13-19",
+   "word": "structure",
+   "field": "example",
+   "from": "Theyjust built a beautiful new structure downtown.",
+   "to": "They just built a beautiful new structure downtown."
+  },
+  {
+   "book": 1,
+   "id": "19-18",
+   "word": "staff",
+   "field": "example",
+   "from": "My dad has a staff offour people to help him at the office.",
+   "to": "My dad has a staff of four people to help him at the office."
+  },
+  {
+   "book": 1,
+   "id": "24-7",
+   "word": "fit",
+   "field": "definition",
+   "from": "If something fits, it is small enough orthe right size to go there.",
+   "to": "If something fits, it is small enough or the right size to go there."
+  },
+  {
+   "book": 1,
+   "id": "28-8",
+   "word": "list",
+   "field": "example",
+   "from": "My mom makes a list ofgroceries to buy.",
+   "to": "My mom makes a list of groceries to buy."
+  },
+  {
+   "book": 1,
+   "id": "29-7",
+   "word": "gain",
+   "field": "definition",
+   "from": "Ifyou gain something, you get more of it.",
+   "to": "If you gain something, you get more of it."
+  },
+  {
+   "book": 1,
+   "id": "29-12",
+   "word": "prefer",
+   "field": "definition",
+   "from": "Ifyou prefer something, you want it more than something else.",
+   "to": "If you prefer something, you want it more than something else."
+  },
+  {
+   "book": 1,
+   "id": "29-16",
+   "word": "rich",
+   "field": "definition",
+   "from": "Ifyou are rich, you have a lot of money.",
+   "to": "If you are rich, you have a lot of money."
+  },
+  {
+   "book": 3,
+   "id": "1-15",
+   "word": "penny",
+   "field": "example",
+   "from": "U.S, President Abraham Lincoln is on the penny.",
+   "to": "U.S. President Abraham Lincoln is on the penny."
+  },
+  {
+   "book": 3,
+   "id": "3-12",
+   "word": "offend",
+   "field": "definition",
+   "from": "To offend someone means to make them angry or upSet.",
+   "to": "To offend someone means to make them angry or upset."
+  },
+  {
+   "book": 3,
+   "id": "3-17",
+   "word": "sensation",
+   "field": "example",
+   "from": "Mom gota painful sensation in her head from the loud noise.",
+   "to": "Mom got a painful sensation in her head from the loud noise."
+  },
+  {
+   "book": 3,
+   "id": "4-3",
+   "word": "curl",
+   "field": "definition",
+   "from": "I ; Acurlis a small piece of something with a round shape.",
+   "to": "A curl is a small piece of something with a round shape."
+  },
+  {
+   "book": 3,
+   "id": "10-13",
+   "word": "relief",
+   "field": "example",
+   "from": "I felta sense of relief when I heard the good news.",
+   "to": "I felt a sense of relief when I heard the good news."
+  },
+  {
+   "book": 3,
+   "id": "11-1",
+   "word": "abnormal",
+   "field": "example",
+   "from": "Her idea of a rt is a bit too abnormal for me.",
+   "to": "Her idea of art is a bit too abnormal for me."
+  },
+  {
+   "book": 3,
+   "id": "13-18",
+   "word": "vessel",
+   "field": "definition",
+   "from": "A vesselis a large ship or boat.",
+   "to": "A vessel is a large ship or boat."
+  },
+  {
+   "book": 3,
+   "id": "14-15",
+   "word": "luxury",
+   "field": "example",
+   "from": "We stayed ata luxury resort for our honeymoon.",
+   "to": "We stayed at a luxury resort for our honeymoon."
+  },
+  {
+   "book": 3,
+   "id": "19-2",
+   "word": "confront",
+   "field": "definition",
+   "from": "A ; To confront a hard situation or person is to deal with it.",
+   "to": "To confront a hard situation or person is to deal with it."
+  },
+  {
+   "book": 3,
+   "id": "21-4",
+   "word": "bang",
+   "field": "example",
+   "from": "The drum m er banged on his drum as he marched in the parade.",
+   "to": "The drummer banged on his drum as he marched in the parade."
+  },
+  {
+   "book": 3,
+   "id": "23-9",
+   "word": "fierce",
+   "field": "example",
+   "from": "Wolves are fierce animals. Don ot disturb them.",
+   "to": "Wolves are fierce animals. Do not disturb them."
+  },
+  {
+   "book": 3,
+   "id": "25-14",
+   "word": "polar",
+   "field": "definition",
+   "from": "I i Polar relates to the cold places on Earth's north and south ends.",
+   "to": "Polar relates to the cold places on Earth's north and south ends."
+  },
+  {
+   "book": 3,
+   "id": "27-12",
+   "word": "precious",
+   "field": "example",
+   "from": "Ina desert, water can be more precious than money.",
+   "to": "In a desert, water can be more precious than money."
+  },
+  {
+   "book": 3,
+   "id": "27-19",
+   "word": "tin",
+   "field": "example",
+   "from": "Soup is acommon food that is often sold in tin cans.",
+   "to": "Soup is a common food that is often sold in tin cans."
+  },
+  {
+   "book": 3,
+   "id": "28-20",
+   "word": "tragedy",
+   "field": "example",
+   "from": "Itwas a tragedy when his house was struck by lightning and burned.",
+   "to": "It was a tragedy when his house was struck by lightning and burned."
+  },
+  {
+   "book": 3,
+   "id": "30-5",
+   "word": "cupboard",
+   "field": "definition",
+   "from": "A cupboard is a piece of furniture that is used to store food or household ite .",
+   "to": "A cupboard is a piece of furniture that is used to store food or household items."
+  },
+  {
+   "book": 3,
+   "id": "30-16",
+   "word": "stain",
+   "field": "example",
+   "from": "He hada red stain on the collar of his shirt.",
+   "to": "He had a red stain on the collar of his shirt."
+  },
+  {
+   "book": 4,
+   "id": "1-3",
+   "word": "cluster",
+   "field": "example",
+   "from": "She held a large cluster ofgrapes in her hand.",
+   "to": "She held a large cluster of grapes in her hand."
+  },
+  {
+   "book": 4,
+   "id": "1-9",
+   "word": "humid",
+   "field": "example",
+   "from": "It is very humid inside ofa sauna.",
+   "to": "It is very humid inside of a sauna."
+  },
+  {
+   "book": 4,
+   "id": "2-3",
+   "word": "arc",
+   "field": "example",
+   "from": "A rainbow has the shape ofan arc.",
+   "to": "A rainbow has the shape of an arc."
+  },
+  {
+   "book": 4,
+   "id": "2-7",
+   "word": "flesh",
+   "field": "example",
+   "from": "Thezebra’s flesh has black and white stripes.",
+   "to": "The zebra’s flesh has black and white stripes."
+  },
+  {
+   "book": 4,
+   "id": "2-11",
+   "word": "kerosene",
+   "field": "example",
+   "from": "Manypeople in poor countries cook on kerosene stoves.",
+   "to": "Many people in poor countries cook on kerosene stoves."
+  },
+  {
+   "book": 4,
+   "id": "2-14",
+   "word": "raft",
+   "field": "example",
+   "from": "The man made a raft out ofbamboo and floated out to sea.",
+   "to": "The man made a raft out of bamboo and floated out to sea."
+  },
+  {
+   "book": 4,
+   "id": "2-16",
+   "word": "stake",
+   "field": "example",
+   "from": "We mark ed our property by placing stakes into the ground.",
+   "to": "We marked our property by placing stakes into the ground."
+  },
+  {
+   "book": 4,
+   "id": "3-7",
+   "word": "disagree",
+   "field": "example",
+   "from": "The lawyers disagreed about the best way tosettle the case.",
+   "to": "The lawyers disagreed about the best way to settle the case."
+  },
+  {
+   "book": 4,
+   "id": "3-10",
+   "word": "hint",
+   "field": "example",
+   "from": "I quietly passed on a hint to mysister about the test.",
+   "to": "I quietly passed on a hint to my sister about the test."
+  },
+  {
+   "book": 4,
+   "id": "3-19",
+   "word": "thorough",
+   "field": "example",
+   "from": "Tina did a thorough job ofcleaning the stains out of the carpet.",
+   "to": "Tina did a thorough job of cleaning the stains out of the carpet."
+  },
+  {
+   "book": 4,
+   "id": "4-2",
+   "word": "damp",
+   "field": "example",
+   "from": "My hair is still damp from myshower.",
+   "to": "My hair is still damp from my shower."
+  },
+  {
+   "book": 4,
+   "id": "4-3",
+   "word": "disapprove",
+   "field": "example",
+   "from": "Alex, disapproved ofhis son’s behavior.",
+   "to": "Alex, disapproved of his son’s behavior."
+  },
+  {
+   "book": 4,
+   "id": "4-11",
+   "word": "perish",
+   "field": "example",
+   "from": "Manypeople perish in wars.",
+   "to": "Many people perish in wars."
+  },
+  {
+   "book": 4,
+   "id": "4-14",
+   "word": "roost",
+   "field": "example",
+   "from": "The family ofdoves made a roost at the top of the tree.",
+   "to": "The family of doves made a roost at the top of the tree."
+  },
+  {
+   "book": 4,
+   "id": "4-20",
+   "word": "weep",
+   "field": "example",
+   "from": "Mysister told me the dramatic movie would make me weep.",
+   "to": "My sister told me the dramatic movie would make me weep."
+  },
+  {
+   "book": 4,
+   "id": "5-3",
+   "word": "edit",
+   "field": "example",
+   "from": "She asked her brother to edit her paper before she submitted itto her teacher.",
+   "to": "She asked her brother to edit her paper before she submitted it to her teacher."
+  },
+  {
+   "book": 4,
+   "id": "5-6",
+   "word": "faint",
+   "field": "example",
+   "from": "Carol fainted because she hadn’ tea ten in over a day.",
+   "to": "Carol fainted because she hadn’t eaten in over a day."
+  },
+  {
+   "book": 4,
+   "id": "5-11",
+   "word": "index",
+   "field": "example",
+   "from": "If you look in the index, you ’ll find the right page number.",
+   "to": "If you look in the index, you’ll find the right page number."
+  },
+  {
+   "book": 4,
+   "id": "6-20",
+   "word": "suit",
+   "field": "definition",
+   "from": "A suit is a set of clothes. It usually includes a jacket with pants ora skirt.",
+   "to": "A suit is a set of clothes. It usually includes a jacket with pants or a skirt."
+  },
+  {
+   "book": 4,
+   "id": "7-1",
+   "word": "account",
+   "field": "definition",
+   "from": "An account with a bank is an arrange me nt to keep one’s money there.",
+   "to": "An account with a bank is an arrangement to keep one’s money there."
+  },
+  {
+   "book": 4,
+   "id": "7-14",
+   "word": "proclaim",
+   "field": "example",
+   "from": "The armygeneral proclaimed that the war was won.",
+   "to": "The army general proclaimed that the war was won."
+  },
+  {
+   "book": 4,
+   "id": "7-19",
+   "word": "volunteer",
+   "field": "example",
+   "from": "Manypeople volunteered to help the adults learn to read.",
+   "to": "Many people volunteered to help the adults learn to read."
+  },
+  {
+   "book": 4,
+   "id": "9-4",
+   "word": "breeze",
+   "field": "example",
+   "from": "The breeze caused the leaves to fall offthe tree.",
+   "to": "The breeze caused the leaves to fall off the tree."
+  },
+  {
+   "book": 4,
+   "id": "9-9",
+   "word": "forgive",
+   "field": "example",
+   "from": "Sa nd ra forgave Peter after he said he was sorry.",
+   "to": "Sandra forgave Peter after he said he was sorry."
+  },
+  {
+   "book": 4,
+   "id": "9-20",
+   "word": "whereas",
+   "field": "example",
+   "from": "Mysister loves horror movies, whereas I prefer comedies.",
+   "to": "My sister loves horror movies, whereas I prefer comedies."
+  },
+  {
+   "book": 4,
+   "id": "10-4",
+   "word": "concept",
+   "field": "example",
+   "from": "I learned some concepts ofmolecules before working in the science lab.",
+   "to": "I learned some concepts of molecules before working in the science lab."
+  },
+  {
+   "book": 4,
+   "id": "10-8",
+   "word": "ferry",
+   "field": "definition",
+   "from": "A ferry is a boat that carries passengers over short di stances.",
+   "to": "A ferry is a boat that carries passengers over short distances."
+  },
+  {
+   "book": 4,
+   "id": "10-9",
+   "word": "handy",
+   "field": "example",
+   "from": "An eraser is handy ifyou make a lot of mistakes.",
+   "to": "An eraser is handy if you make a lot of mistakes."
+  },
+  {
+   "book": 4,
+   "id": "10-13",
+   "word": "particle",
+   "field": "example",
+   "from": "The bottles of wine were covered in a layer ofdust particles.",
+   "to": "The bottles of wine were covered in a layer of dust particles."
+  },
+  {
+   "book": 4,
+   "id": "10-15",
+   "word": "refrain",
+   "field": "example",
+   "from": "The doctor asked Mary to refrain from eating fast food as part ofher diet.",
+   "to": "The doctor asked Mary to refrain from eating fast food as part of her diet."
+  },
+  {
+   "book": 4,
+   "id": "10-17",
+   "word": "sophisticated",
+   "field": "example",
+   "from": "Jake is one of the most sophisticated per so ns I’ve ever met.",
+   "to": "Jake is one of the most sophisticated persons I’ve ever met."
+  },
+  {
+   "book": 4,
+   "id": "11-1",
+   "word": "alliance",
+   "field": "example",
+   "from": "Thejunior executives formed an alliance with each other.",
+   "to": "The junior executives formed an alliance with each other."
+  },
+  {
+   "book": 4,
+   "id": "11-2",
+   "word": "applause",
+   "field": "example",
+   "from": "At the end ofhis speech, everyone gave applause.",
+   "to": "At the end of his speech, everyone gave applause."
+  },
+  {
+   "book": 4,
+   "id": "11-8",
+   "word": "detail",
+   "field": "example",
+   "from": "Jane told Ben all the details ofher trip to China.",
+   "to": "Jane told Ben all the details of her trip to China."
+  },
+  {
+   "book": 4,
+   "id": "11-11",
+   "word": "equip",
+   "field": "example",
+   "from": "Steve was equipped with the tools needed to do thejob.",
+   "to": "Steve was equipped with the tools needed to do the job."
+  },
+  {
+   "book": 4,
+   "id": "11-14",
+   "word": "impact",
+   "field": "example",
+   "from": "Mygrandmother had a great impact on my life.",
+   "to": "My grandmother had a great impact on my life."
+  },
+  {
+   "book": 4,
+   "id": "11-20",
+   "word": "vain",
+   "field": "example",
+   "from": "Rebecca is so vain that she looks at herselfin every mirror.",
+   "to": "Rebecca is so vain that she looks at herself in every mirror."
+  },
+  {
+   "book": 4,
+   "id": "12-1",
+   "word": "alternative",
+   "field": "definition",
+   "from": "An alternative is something that you can choose instead ofyour first choice.",
+   "to": "An alternative is something that you can choose instead of your first choice."
+  },
+  {
+   "book": 4,
+   "id": "12-10",
+   "word": "enthusiasm",
+   "field": "example",
+   "from": "The crowd showed their enthusiasm forthe soccer team by cheering loudly.",
+   "to": "The crowd showed their enthusiasm for the soccer team by cheering loudly."
+  },
+  {
+   "book": 4,
+   "id": "13-13",
+   "word": "protein",
+   "field": "example",
+   "from": "Fish and beefare good sources of protein.",
+   "to": "Fish and beef are good sources of protein."
+  },
+  {
+   "book": 4,
+   "id": "13-17",
+   "word": "van",
+   "field": "example",
+   "from": "The delivery company uses large vans to deliverpackages.",
+   "to": "The delivery company uses large vans to deliver packages."
+  },
+  {
+   "book": 4,
+   "id": "15-1",
+   "word": "although",
+   "field": "definition",
+   "from": "You use although to say that one thing is contrast ed by another.",
+   "to": "You use although to say that one thing is contrasted by another."
+  },
+  {
+   "book": 4,
+   "id": "15-16",
+   "word": "midst",
+   "field": "example",
+   "from": "She was in the midst ofcleaning when the te le phone rang.",
+   "to": "She was in the midst of cleaning when the telephone rang."
+  },
+  {
+   "book": 4,
+   "id": "16-15",
+   "word": "scrape",
+   "field": "example",
+   "from": "I accidentally scraped the paint offthe side of the car.",
+   "to": "I accidentally scraped the paint off the side of the car."
+  },
+  {
+   "book": 4,
+   "id": "16-18",
+   "word": "stitch",
+   "field": "definition",
+   "from": "To stitch is to use a need le and th read to join pieces of cloth together.",
+   "to": "To stitch is to use a needle and thread to join pieces of cloth together."
+  },
+  {
+   "book": 4,
+   "id": "16-18",
+   "word": "stitch",
+   "field": "example",
+   "from": "Mygrandmother stitched the pieces together to make a big blanket.",
+   "to": "My grandmother stitched the pieces together to make a big blanket."
+  },
+  {
+   "book": 4,
+   "id": "17-17",
+   "word": "stormy",
+   "field": "definition",
+   "from": "Stormy describes something affected or characterized by st or ms.",
+   "to": "Stormy describes something affected or characterized by storms."
+  },
+  {
+   "book": 4,
+   "id": "18-8",
+   "word": "complicate",
+   "field": "example",
+   "from": "The bad weather complicated finishing thejob quickly.",
+   "to": "The bad weather complicated finishing the job quickly."
+  },
+  {
+   "book": 4,
+   "id": "18-10",
+   "word": "errand",
+   "field": "example",
+   "from": "He couldn’ tgo to practice because he had several errands to do.",
+   "to": "He couldn’t go to practice because he had several errands to do."
+  },
+  {
+   "book": 4,
+   "id": "19-5",
+   "word": "breakdown",
+   "field": "definition",
+   "from": "A breakdown is a fa i lure to work correctly.",
+   "to": "A breakdown is a failure to work correctly."
+  },
+  {
+   "book": 4,
+   "id": "19-9",
+   "word": "etc.",
+   "field": "example",
+   "from": "She was going to bring tr eats to the party: cookies, muffins, cake, etc.",
+   "to": "She was going to bring treats to the party: cookies, muffins, cake, etc."
+  },
+  {
+   "book": 4,
+   "id": "20-1",
+   "word": "betray",
+   "field": "definition",
+   "from": "To betray someone means to treat them in a dish one st way.",
+   "to": "To betray someone means to treat them in a dishonest way."
+  },
+  {
+   "book": 4,
+   "id": "20-2",
+   "word": "blast",
+   "field": "example",
+   "from": "There was a loud blast when the police officer fi red the gun.",
+   "to": "There was a loud blast when the police officer fired the gun."
+  },
+  {
+   "book": 4,
+   "id": "20-9",
+   "word": "dent",
+   "field": "definition",
+   "from": "A dent is damage caused by something heavy hit ti ng something else.",
+   "to": "A dent is damage caused by something heavy hitting something else."
+  },
+  {
+   "book": 4,
+   "id": "20-10",
+   "word": "distrust",
+   "field": "example",
+   "from": "Don’t lend money to someone ifyou distrust them!",
+   "to": "Don’t lend money to someone if you distrust them!"
+  },
+  {
+   "book": 4,
+   "id": "20-19",
+   "word": "treachery",
+   "field": "example",
+   "from": "The man ran away to escape from the treachery ofhis wife.",
+   "to": "The man ran away to escape from the treachery of his wife."
+  },
+  {
+   "book": 4,
+   "id": "21-3",
+   "word": "chronicle",
+   "field": "definition",
+   "from": "To chronicle something means to re co rd an event or speech.",
+   "to": "To chronicle something means to record an event or speech."
+  },
+  {
+   "book": 4,
+   "id": "21-7",
+   "word": "infect",
+   "field": "example",
+   "from": "The common cold infects hundreds of millions ofpeople each year.",
+   "to": "The common cold infects hundreds of millions of people each year."
+  },
+  {
+   "book": 4,
+   "id": "21-8",
+   "word": "itch",
+   "field": "example",
+   "from": "The rough fabric in his shirt made the back ofhis neck itch.",
+   "to": "The rough fabric in his shirt made the back of his neck itch."
+  },
+  {
+   "book": 4,
+   "id": "21-9",
+   "word": "literature",
+   "field": "example",
+   "from": "Early American literature covers the poetryand stories from 1500 to 1800.",
+   "to": "Early American literature covers the poetry and stories from 1500 to 1800."
+  },
+  {
+   "book": 4,
+   "id": "21-15",
+   "word": "sum",
+   "field": "example",
+   "from": "He calculated the numbers to see what the sum ofhis bills would be.",
+   "to": "He calculated the numbers to see what the sum of his bills would be."
+  },
+  {
+   "book": 4,
+   "id": "22-3",
+   "word": "condemn",
+   "field": "example",
+   "from": "Thejudge condemned the criminal to five years in pr is on.",
+   "to": "The judge condemned the criminal to five years in prison."
+  },
+  {
+   "book": 4,
+   "id": "22-6",
+   "word": "economy",
+   "field": "definition",
+   "from": "An economy is the money and businesses of a country or re gi on.",
+   "to": "An economy is the money and businesses of a country or region."
+  },
+  {
+   "book": 4,
+   "id": "22-6",
+   "word": "economy",
+   "field": "example",
+   "from": "The factory was good for the economy because it broughtjobs tothe area.",
+   "to": "The factory was good for the economy because it brought jobs to the area."
+  },
+  {
+   "book": 4,
+   "id": "23-5",
+   "word": "evolve",
+   "field": "example",
+   "from": "Manypeople think that humans evolved from animals.",
+   "to": "Many people think that humans evolved from animals."
+  },
+  {
+   "book": 4,
+   "id": "23-10",
+   "word": "intellectual",
+   "field": "example",
+   "from": "We ’ve always considered my Uncle Max the intellectual of the family.",
+   "to": "We’ve always considered my Uncle Max the intellectual of the family."
+  },
+  {
+   "book": 4,
+   "id": "23-13",
+   "word": "multiply",
+   "field": "example",
+   "from": "In the past year, the number ofpeople at work multiplied by ten percent.",
+   "to": "In the past year, the number of people at work multiplied by ten percent."
+  },
+  {
+   "book": 4,
+   "id": "23-14",
+   "word": "offspring",
+   "field": "example",
+   "from": "The dog’s offspring had the same color offur as she did.",
+   "to": "The dog’s offspring had the same color of fur as she did."
+  },
+  {
+   "book": 4,
+   "id": "23-16",
+   "word": "regulate",
+   "field": "example",
+   "from": "The bank regulates how much money people can borrowfrom it.",
+   "to": "The bank regulates how much money people can borrow from it."
+  },
+  {
+   "book": 4,
+   "id": "24-4",
+   "word": "core",
+   "field": "example",
+   "from": "The rings ofa tree startforming at its core.",
+   "to": "The rings of a tree start forming at its core."
+  },
+  {
+   "book": 4,
+   "id": "25-6",
+   "word": "ethical",
+   "field": "example",
+   "from": "Manypeople believe that it is ethical to help others in need.",
+   "to": "Many people believe that it is ethical to help others in need."
+  },
+  {
+   "book": 4,
+   "id": "25-12",
+   "word": "nurture",
+   "field": "example",
+   "from": "Ro be rt nurtured his plants, and that is why they grow so well.",
+   "to": "Robert nurtured his plants, and that is why they grow so well."
+  },
+  {
+   "book": 4,
+   "id": "26-8",
+   "word": "cure",
+   "field": "example",
+   "from": "My dent i st cured me ofmy toothache.",
+   "to": "My dentist cured me of my toothache."
+  },
+  {
+   "book": 4,
+   "id": "26-17",
+   "word": "nutrition",
+   "field": "example",
+   "from": "It is important to pay attention to nutrition ifyou want to be an athlete.",
+   "to": "It is important to pay attention to nutrition if you want to be an athlete."
+  },
+  {
+   "book": 4,
+   "id": "27-2",
+   "word": "birthplace",
+   "field": "example",
+   "from": "China is the birthplace ofchopsticks.",
+   "to": "China is the birthplace of chopsticks."
+  },
+  {
+   "book": 4,
+   "id": "27-11",
+   "word": "equator",
+   "field": "example",
+   "from": "The equator crosses the nor the rn part of South America.",
+   "to": "The equator crosses the northern part of South America."
+  },
+  {
+   "book": 4,
+   "id": "27-14",
+   "word": "formation",
+   "field": "example",
+   "from": "The formation of ice happens when waterfreezes.",
+   "to": "The formation of ice happens when water freezes."
+  },
+  {
+   "book": 4,
+   "id": "28-1",
+   "word": "avail",
+   "field": "definition",
+   "from": "Avail is help. It is often used in the achieve me nt of a goal.",
+   "to": "Avail is help. It is often used in the achievement of a goal."
+  },
+  {
+   "book": 4,
+   "id": "28-11",
+   "word": "plague",
+   "field": "example",
+   "from": "A plague in Europe killed millions ofpeople.",
+   "to": "A plague in Europe killed millions of people."
+  },
+  {
+   "book": 4,
+   "id": "28-12",
+   "word": "presently",
+   "field": "example",
+   "from": "Presently, our pr of its are good, but by next year we can do even better.",
+   "to": "Presently, our profits are good, but by next year we can do even better."
+  },
+  {
+   "book": 4,
+   "id": "29-2",
+   "word": "candidate",
+   "field": "example",
+   "from": "Alice is the best candidate for thejob.",
+   "to": "Alice is the best candidate for the job."
+  },
+  {
+   "book": 4,
+   "id": "29-5",
+   "word": "enhance",
+   "field": "example",
+   "from": "A my’s blue shirt really enhances the color ofher eyes.",
+   "to": "A my’s blue shirt really enhances the color of her eyes."
+  },
+  {
+   "book": 4,
+   "id": "29-6",
+   "word": "era",
+   "field": "example",
+   "from": "During the medieval era, knights wore protect i ve armor.",
+   "to": "During the medieval era, knights wore protective armor."
+  },
+  {
+   "book": 4,
+   "id": "29-11",
+   "word": "mobile",
+   "field": "example",
+   "from": "Mobile ph ones are popular because you can take them anywhere.",
+   "to": "Mobile phones are popular because you can take them anywhere."
+  },
+  {
+   "book": 4,
+   "id": "29-12",
+   "word": "modify",
+   "field": "example",
+   "from": "I modified my out fit by adding a belt to it.",
+   "to": "I modified my outfit by adding a belt to it."
+  },
+  {
+   "book": 4,
+   "id": "29-14",
+   "word": "phenomenon",
+   "field": "example",
+   "from": "I was amazed when I saw the phenomenon ofshooting stars.",
+   "to": "I was amazed when I saw the phenomenon of shooting stars."
+  },
+  {
+   "book": 4,
+   "id": "29-18",
+   "word": "territory",
+   "field": "definition",
+   "from": "A territory is a piece of land that belongs to a country but is n’t a state.",
+   "to": "A territory is a piece of land that belongs to a country but isn’t a state."
+  },
+  {
+   "book": 4,
+   "id": "29-20",
+   "word": "transportation",
+   "field": "definition",
+   "from": "Transportation is any type of vehicle that can carry people or things.r things.",
+   "to": "Transportation is any type of vehicle that can carry people or things."
+  },
+  {
+   "book": 4,
+   "id": "30-8",
+   "word": "martial",
+   "field": "example",
+   "from": "Kara te is a martial art that began many years ago in Japan.",
+   "to": "Karate is a martial art that began many years ago in Japan."
+  },
+  {
+   "book": 4,
+   "id": "30-9",
+   "word": "organic",
+   "field": "example",
+   "from": "The organic carrots are more expensive, but they ’re better for you.",
+   "to": "The organic carrots are more expensive, but they’re better for you."
+  },
+  {
+   "book": 4,
+   "id": "30-13",
+   "word": "sheer",
+   "field": "example",
+   "from": "I was impressed by her sheer dedication tojogging.",
+   "to": "I was impressed by her sheer dedication to jogging."
+  },
+  {
+   "book": 4,
+   "id": "30-17",
+   "word": "tornado",
+   "field": "example",
+   "from": "During a tornado, the safe st place to be is underground.",
+   "to": "During a tornado, the safest place to be is underground."
+  },
+  {
+   "book": 4,
+   "id": "30-18",
+   "word": "typhoon",
+   "field": "example",
+   "from": "Thousands ofpeople lost electricity after a typhoon hit Australia.",
+   "to": "Thousands of people lost electricity after a typhoon hit Australia."
+  },
+  {
+   "book": 5,
+   "id": "1-4",
+   "word": "convenience",
+   "field": "example",
+   "from": "The Internet allows consume rs to shop at their own convenience.",
+   "to": "The Internet allows consumers to shop at their own convenience."
+  },
+  {
+   "book": 5,
+   "id": "1-5",
+   "word": "dearth",
+   "field": "example",
+   "from": "There is a dearth ofmoney in my bank account. I can’t afford a new car.",
+   "to": "There is a dearth of money in my bank account. I can’t afford a new car."
+  },
+  {
+   "book": 5,
+   "id": "1-6",
+   "word": "deliberate",
+   "field": "definition",
+   "from": "If a thing you do is deliberate, you i nt end to do it.",
+   "to": "If a thing you do is deliberate, you intend to do it."
+  },
+  {
+   "book": 5,
+   "id": "1-7",
+   "word": "dire",
+   "field": "example",
+   "from": "The torn a do created a dire situation for the small town.",
+   "to": "The tornado created a dire situation for the small town."
+  },
+  {
+   "book": 5,
+   "id": "1-8",
+   "word": "elapse",
+   "field": "example",
+   "from": "A fewseconds must elapse before you can take another picture.",
+   "to": "A few seconds must elapse before you can take another picture."
+  },
+  {
+   "book": 5,
+   "id": "1-13",
+   "word": "mundane",
+   "field": "example",
+   "from": "The man had the mundane chore of ra king thousands of leaves into piles.",
+   "to": "The man had the mundane chore of raking thousands of leaves into piles."
+  },
+  {
+   "book": 5,
+   "id": "1-15",
+   "word": "outrage",
+   "field": "example",
+   "from": "Tom my was feeling outrage when his parents said he couldn’ tgo to the dance.",
+   "to": "Tommy was feeling outrage when his parents said he couldn’t go to the dance."
+  },
+  {
+   "book": 5,
+   "id": "1-16",
+   "word": "paltry",
+   "field": "example",
+   "from": "The poor man had a paltry sum ofmoney.",
+   "to": "The poor man had a paltry sum of money."
+  },
+  {
+   "book": 5,
+   "id": "1-18",
+   "word": "resourceful",
+   "field": "example",
+   "from": "After his boatsunk, Matt was resourceful enough to build a raft.",
+   "to": "After his boat sunk, Matt was resourceful enough to build a raft."
+  },
+  {
+   "book": 5,
+   "id": "1-19",
+   "word": "sustenance",
+   "field": "example",
+   "from": "Without the proper sustenance, the man will star ve.",
+   "to": "Without the proper sustenance, the man will starve."
+  },
+  {
+   "book": 5,
+   "id": "1-20",
+   "word": "tedious",
+   "field": "example",
+   "from": "His job involved a lot of tedious typing, fi li ng, and organizing.",
+   "to": "His job involved a lot of tedious typing, filing, and organizing."
+  },
+  {
+   "book": 5,
+   "id": "2-4",
+   "word": "ample",
+   "field": "example",
+   "from": "There was an ample supply ofoats to feed the horses.",
+   "to": "There was an ample supply of oats to feed the horses."
+  },
+  {
+   "book": 5,
+   "id": "2-6",
+   "word": "cathedral",
+   "field": "example",
+   "from": "The large cathedral is full ofpeople on Sun day mornings.",
+   "to": "The large cathedral is full of people on Sunday mornings."
+  },
+  {
+   "book": 5,
+   "id": "2-7",
+   "word": "deprive",
+   "field": "example",
+   "from": "Because the child was bad, she was deprived ofher dessert after dinner.",
+   "to": "Because the child was bad, she was deprived of her dessert after dinner."
+  },
+  {
+   "book": 5,
+   "id": "2-13",
+   "word": "moisture",
+   "field": "definition",
+   "from": "Moisture is small drops ofwater in the air or on a surface.",
+   "to": "Moisture is small drops of water in the air or on a surface."
+  },
+  {
+   "book": 5,
+   "id": "2-19",
+   "word": "scarce",
+   "field": "example",
+   "from": "When gasoline was scarce, we rode our bikes, instead ofdriving, to school.",
+   "to": "When gasoline was scarce, we rode our bikes, instead of driving, to school."
+  },
+  {
+   "book": 5,
+   "id": "2-20",
+   "word": "speculate",
+   "field": "example",
+   "from": "Mysister looked at the sky and speculated that it would rain tomorrow.",
+   "to": "My sister looked at the sky and speculated that it would rain tomorrow."
+  },
+  {
+   "book": 5,
+   "id": "3-7",
+   "word": "collision",
+   "field": "definition",
+   "from": "A collision is the act of two things hit ti ng into each another.",
+   "to": "A collision is the act of two things hitting into each another."
+  },
+  {
+   "book": 5,
+   "id": "4-10",
+   "word": "infrastructure",
+   "field": "example",
+   "from": "Power lines are important parts ofa city’s infrastructure.",
+   "to": "Power lines are important parts of a city’s infrastructure."
+  },
+  {
+   "book": 5,
+   "id": "4-18",
+   "word": "subsidy",
+   "field": "definition",
+   "from": "A subsidy is money given by the government to companies to as si st them.",
+   "to": "A subsidy is money given by the government to companies to assist them."
+  },
+  {
+   "book": 5,
+   "id": "4-19",
+   "word": "transaction",
+   "field": "example",
+   "from": "Because the clerk was new at thejob, the simple transaction took a long time.",
+   "to": "Because the clerk was new at the job, the simple transaction took a long time."
+  },
+  {
+   "book": 5,
+   "id": "5-2",
+   "word": "astonish",
+   "field": "example",
+   "from": "The amount ofpeople that came to her party astonished her.",
+   "to": "The amount of people that came to her party astonished her."
+  },
+  {
+   "book": 5,
+   "id": "5-10",
+   "word": "molecule",
+   "field": "example",
+   "from": "A tiny drop of water is made up of thousands of molecules ofwater.",
+   "to": "A tiny drop of water is made up of thousands of molecules of water."
+  },
+  {
+   "book": 5,
+   "id": "5-11",
+   "word": "ongoing",
+   "field": "example",
+   "from": "The development of plants is ongoing because it takes time for them tomature.",
+   "to": "The development of plants is ongoing because it takes time for them to mature."
+  },
+  {
+   "book": 5,
+   "id": "5-13",
+   "word": "precise",
+   "field": "example",
+   "from": "The build er was very precise about where he placed the nails.",
+   "to": "The builder was very precise about where he placed the nails."
+  },
+  {
+   "book": 5,
+   "id": "5-16",
+   "word": "remedy",
+   "field": "example",
+   "from": "A good remedy for a headache is an aspirin and a glass ofwater.",
+   "to": "A good remedy for a headache is an aspirin and a glass of water."
+  },
+  {
+   "book": 5,
+   "id": "6-9",
+   "word": "indigenous",
+   "field": "definition",
+   "from": "If something is indigenous, it is originally from, or na ti ve to, a place.",
+   "to": "If something is indigenous, it is originally from, or native to, a place."
+  },
+  {
+   "book": 5,
+   "id": "6-12",
+   "word": "migraine",
+   "field": "example",
+   "from": "Mysister gets a migraine every time she has a lot of stress.",
+   "to": "My sister gets a migraine every time she has a lot of stress."
+  },
+  {
+   "book": 5,
+   "id": "7-4",
+   "word": "Celsius",
+   "field": "example",
+   "from": "Water freezes atzero degrees Celsius.",
+   "to": "Water freezes at zero degrees Celsius."
+  },
+  {
+   "book": 5,
+   "id": "7-10",
+   "word": "feat",
+   "field": "definition",
+   "from": "A feat is an impressive or difficult achieve me nt or action.",
+   "to": "A feat is an impressive or difficult achievement or action."
+  },
+  {
+   "book": 5,
+   "id": "7-16",
+   "word": "reproductive",
+   "field": "example",
+   "from": "The reproductive system ofa plant is simple.",
+   "to": "The reproductive system of a plant is simple."
+  },
+  {
+   "book": 5,
+   "id": "9-2",
+   "word": "benevolent",
+   "field": "example",
+   "from": "Myfather was a benevolent man and gave lots ofmoney to charity.",
+   "to": "My father was a benevolent man and gave lots of money to charity."
+  },
+  {
+   "book": 5,
+   "id": "9-11",
+   "word": "managerial",
+   "field": "definition",
+   "from": "Managerial describes something related to a manager or manage me nt.",
+   "to": "Managerial describes something related to a manager or management."
+  },
+  {
+   "book": 5,
+   "id": "9-13",
+   "word": "obsolete",
+   "field": "example",
+   "from": "Since computers became in expensive, type write rs have become obsolete.",
+   "to": "Since computers became inexpensive, typewriters have become obsolete."
+  },
+  {
+   "book": 5,
+   "id": "9-14",
+   "word": "peninsula",
+   "field": "example",
+   "from": "The state of Florida is an example ofa peninsula.",
+   "to": "The state of Florida is an example of a peninsula."
+  },
+  {
+   "book": 5,
+   "id": "9-19",
+   "word": "spectacular",
+   "field": "example",
+   "from": "There was a spectacular fire works di sp lay in the park at New Year.",
+   "to": "There was a spectacular fireworks display in the park at New Year."
+  },
+  {
+   "book": 5,
+   "id": "10-1",
+   "word": "accountant",
+   "field": "example",
+   "from": "The accountant helped me keep track ofmy money.",
+   "to": "The accountant helped me keep track of my money."
+  },
+  {
+   "book": 5,
+   "id": "10-6",
+   "word": "enterprise",
+   "field": "example",
+   "from": "Myfather owns an advertising enterprise.",
+   "to": "My father owns an advertising enterprise."
+  },
+  {
+   "book": 5,
+   "id": "10-13",
+   "word": "precaution",
+   "field": "example",
+   "from": "Asa precaution, you should puton a heavy coat before going outin cold weather.",
+   "to": "As a precaution, you should puton a heavy coat before going outin cold weather."
+  },
+  {
+   "book": 5,
+   "id": "10-19",
+   "word": "spade",
+   "field": "example",
+   "from": "The garden er used her spade to make a hole for the seed.",
+   "to": "The gardener used her spade to make a hole for the seed."
+  },
+  {
+   "book": 5,
+   "id": "11-15",
+   "word": "notorious",
+   "field": "example",
+   "from": "This area of town is notorious forgang activity.",
+   "to": "This area of town is notorious for gang activity."
+  },
+  {
+   "book": 5,
+   "id": "11-18",
+   "word": "partiality",
+   "field": "example",
+   "from": "She has a partiality for walking to school instead ofdriving.",
+   "to": "She has a partiality for walking to school instead of driving."
+  },
+  {
+   "book": 5,
+   "id": "11-19",
+   "word": "spontaneous",
+   "field": "example",
+   "from": "My wife made a spontaneous decision to buy a news ofa while I was at work.",
+   "to": "My wife made a spontaneous decision to buy a news of a while I was at work."
+  },
+  {
+   "book": 5,
+   "id": "12-3",
+   "word": "appoint",
+   "field": "example",
+   "from": "Two students were appointed to help the scientists with their re search.",
+   "to": "Two students were appointed to help the scientists with their research."
+  },
+  {
+   "book": 5,
+   "id": "12-5",
+   "word": "competence",
+   "field": "example",
+   "from": "Thejob was easy because the group had enough competence to do it well.",
+   "to": "The job was easy because the group had enough competence to do it well."
+  },
+  {
+   "book": 5,
+   "id": "12-13",
+   "word": "monument",
+   "field": "definition",
+   "from": "A monument is a structure that is built to re mind people of a person or event.",
+   "to": "A monument is a structure that is built to remind people of a person or event."
+  },
+  {
+   "book": 5,
+   "id": "12-15",
+   "word": "posture",
+   "field": "example",
+   "from": "Your back will feel better ifyou improve your posture.",
+   "to": "Your back will feel better if you improve your posture."
+  },
+  {
+   "book": 5,
+   "id": "13-6",
+   "word": "criteria",
+   "field": "example",
+   "from": "Before she got thejob, she had to meet all the necessary criteria.",
+   "to": "Before she got the job, she had to meet all the necessary criteria."
+  },
+  {
+   "book": 5,
+   "id": "13-7",
+   "word": "crust",
+   "field": "example",
+   "from": "The little boy never ate the crust ofhis pizza.",
+   "to": "The little boy never ate the crust of his pizza."
+  },
+  {
+   "book": 5,
+   "id": "13-13",
+   "word": "heap",
+   "field": "example",
+   "from": "After the building was torn down, all that was left was a heap ofbricks.",
+   "to": "After the building was torn down, all that was left was a heap of bricks."
+  },
+  {
+   "book": 5,
+   "id": "13-17",
+   "word": "ornament",
+   "field": "definition",
+   "from": "An ornament is an attractive object that people di sp lay in their homes.",
+   "to": "An ornament is an attractive object that people display in their homes."
+  },
+  {
+   "book": 5,
+   "id": "14-2",
+   "word": "aspect",
+   "field": "example",
+   "from": "I thought about the different aspects ofowning two dogs.",
+   "to": "I thought about the different aspects of owning two dogs."
+  },
+  {
+   "book": 5,
+   "id": "14-19",
+   "word": "specify",
+   "field": "example",
+   "from": "The po st er didn’t specify where the concert was taking place.",
+   "to": "The poster didn’t specify where the concert was taking place."
+  },
+  {
+   "book": 5,
+   "id": "15-5",
+   "word": "dilemma",
+   "field": "example",
+   "from": "Choosing either the tastier or health i er drink proved to be quite a dilemma.",
+   "to": "Choosing either the tastier or healthier drink proved to be quite a dilemma."
+  },
+  {
+   "book": 5,
+   "id": "15-6",
+   "word": "elaborate",
+   "field": "example",
+   "from": "She gave the teacher an elaborate explanation ofher project.",
+   "to": "She gave the teacher an elaborate explanation of her project."
+  },
+  {
+   "book": 5,
+   "id": "15-7",
+   "word": "facilitate",
+   "field": "example",
+   "from": "To facilitate the meeting, Melissa used a simple computerprogram.",
+   "to": "To facilitate the meeting, Melissa used a simple computer program."
+  },
+  {
+   "book": 5,
+   "id": "15-9",
+   "word": "grid",
+   "field": "definition",
+   "from": "A grid is a pattern of squares with numbers and let te rs to find places on a map.",
+   "to": "A grid is a pattern of squares with numbers and letters to find places on a map."
+  },
+  {
+   "book": 5,
+   "id": "15-16",
+   "word": "nausea",
+   "field": "example",
+   "from": "The doctor said the medicine would help get rid ofher nausea.",
+   "to": "The doctor said the medicine would help get rid of her nausea."
+  },
+  {
+   "book": 5,
+   "id": "16-11",
+   "word": "fraud",
+   "field": "example",
+   "from": "Experts say that credit card fraud increases around the ho li days.",
+   "to": "Experts say that credit card fraud increases around the holidays."
+  },
+  {
+   "book": 5,
+   "id": "16-12",
+   "word": "hydrogen",
+   "field": "example",
+   "from": "Balloons filled with hydrogen can easily float away ifyou a ren’t careful.",
+   "to": "Balloons filled with hydrogen can easily float away if you aren’t careful."
+  },
+  {
+   "book": 5,
+   "id": "16-16",
+   "word": "parachute",
+   "field": "example",
+   "from": "They used parachutes dropped from airplanes to se nd supplies to the civilians.",
+   "to": "They used parachutes dropped from airplanes to send supplies to the civilians."
+  },
+  {
+   "book": 5,
+   "id": "17-6",
+   "word": "gossip",
+   "field": "definition",
+   "from": "Gossip is information that might be untrue but is still discussed any way.",
+   "to": "Gossip is information that might be untrue but is still discussed anyway."
+  },
+  {
+   "book": 5,
+   "id": "17-8",
+   "word": "graffiti",
+   "field": "definition",
+   "from": "Graffiti is words or dr a wings in public places.",
+   "to": "Graffiti is words or drawings in public places."
+  },
+  {
+   "book": 5,
+   "id": "17-14",
+   "word": "shaft",
+   "field": "definition",
+   "from": "A shaft is a hand le of a tool or weapon.",
+   "to": "A shaft is a handle of a tool or weapon."
+  },
+  {
+   "book": 5,
+   "id": "17-14",
+   "word": "shaft",
+   "field": "example",
+   "from": "The golfclub had a long wooden shaft that he held in his hands.",
+   "to": "The golf club had a long wooden shaft that he held in his hands."
+  },
+  {
+   "book": 5,
+   "id": "17-16",
+   "word": "stimulus",
+   "field": "example",
+   "from": "Having a lot ofmoney is a stimulus for people to buy more things.",
+   "to": "Having a lot of money is a stimulus for people to buy more things."
+  },
+  {
+   "book": 5,
+   "id": "18-2",
+   "word": "amnesty",
+   "field": "example",
+   "from": "She was denied amnesty for her involve me nt in the war.",
+   "to": "She was denied amnesty for her involvement in the war."
+  },
+  {
+   "book": 5,
+   "id": "18-11",
+   "word": "dumb",
+   "field": "example",
+   "from": "She did not share the secret. She remained si le nt as if she were dumb.",
+   "to": "She did not share the secret. She remained silent as if she were dumb."
+  },
+  {
+   "book": 5,
+   "id": "18-15",
+   "word": "nick",
+   "field": "example",
+   "from": "While cut ti ng the carrots, the cook nicked his finger with the edge ofhis knife.",
+   "to": "While cutting the carrots, the cook nicked his finger with the edge of his knife."
+  },
+  {
+   "book": 5,
+   "id": "19-5",
+   "word": "context",
+   "field": "example",
+   "from": "They studied the context of the battle before gi vi ng their presentation.",
+   "to": "They studied the context of the battle before giving their presentation."
+  },
+  {
+   "book": 5,
+   "id": "19-16",
+   "word": "precipitate",
+   "field": "definition",
+   "from": "To precipitate an event means to cause it to happen soon er than normal.",
+   "to": "To precipitate an event means to cause it to happen sooner than normal."
+  },
+  {
+   "book": 5,
+   "id": "19-20",
+   "word": "tactic",
+   "field": "example",
+   "from": "Sam thought ofa good tactic in order to attract more business.",
+   "to": "Sam thought of a good tactic in order to attract more business."
+  },
+  {
+   "book": 5,
+   "id": "20-2",
+   "word": "antibiotic",
+   "field": "example",
+   "from": "The doctor gave me a shot ofan antibiotic when I got the flu.",
+   "to": "The doctor gave me a shot of an antibiotic when I got the flu."
+  },
+  {
+   "book": 5,
+   "id": "20-9",
+   "word": "input",
+   "field": "example",
+   "from": "Type the input into the computerprogram.",
+   "to": "Type the input into the computer program."
+  },
+  {
+   "book": 5,
+   "id": "20-15",
+   "word": "pinch",
+   "field": "example",
+   "from": "I pinched my nose, so I couldn’t smell the odorfrom the garbage.",
+   "to": "I pinched my nose, so I couldn’t smell the odor from the garbage."
+  },
+  {
+   "book": 5,
+   "id": "20-19",
+   "word": "spiral",
+   "field": "example",
+   "from": "A st ra nd of DNA looks like two interlocking spirals.",
+   "to": "A strand of DNA looks like two interlocking spirals."
+  },
+  {
+   "book": 5,
+   "id": "21-2",
+   "word": "attribute",
+   "field": "example",
+   "from": "He is n’t very clever, but he does have some other positive attributes.",
+   "to": "He isn’t very clever, but he does have some other positive attributes."
+  },
+  {
+   "book": 5,
+   "id": "21-3",
+   "word": "bilingual",
+   "field": "example",
+   "from": "Since you already know English, after learning French you ’ll be bilingual.",
+   "to": "Since you already know English, after learning French you’ll be bilingual."
+  },
+  {
+   "book": 5,
+   "id": "21-4",
+   "word": "clone",
+   "field": "example",
+   "from": "Scientists recently made a clone ofa sheep.",
+   "to": "Scientists recently made a clone of a sheep."
+  },
+  {
+   "book": 5,
+   "id": "21-7",
+   "word": "dash",
+   "field": "example",
+   "from": "Helen dashed up the stairs, so she wouldn’ tbe late for her appoint me nt.",
+   "to": "Helen dashed up the stairs, so she wouldn’t be late for her appointment."
+  },
+  {
+   "book": 5,
+   "id": "21-9",
+   "word": "fluorescent",
+   "field": "example",
+   "from": "She highlighted the key words in the document with a fluorescent yellowpen.",
+   "to": "She highlighted the key words in the document with a fluorescent yellow pen."
+  },
+  {
+   "book": 5,
+   "id": "21-10",
+   "word": "furious",
+   "field": "example",
+   "from": "Myfather was furious when he read my bad school report.",
+   "to": "My father was furious when he read my bad school report."
+  },
+  {
+   "book": 5,
+   "id": "21-16",
+   "word": "plausible",
+   "field": "example",
+   "from": "It is plausible that Jack is n’t here today because he is sick.",
+   "to": "It is plausible that Jack isn’t here today because he is sick."
+  },
+  {
+   "book": 5,
+   "id": "21-18",
+   "word": "sibling",
+   "field": "example",
+   "from": "Jane has two siblings, an older brother and a young er sister.",
+   "to": "Jane has two siblings, an older brother and a younger sister."
+  },
+  {
+   "book": 5,
+   "id": "22-1",
+   "word": "acid",
+   "field": "example",
+   "from": "In chemistry class, we mixed two acids together and watched the re action.",
+   "to": "In chemistry class, we mixed two acids together and watched the reaction."
+  },
+  {
+   "book": 5,
+   "id": "22-2",
+   "word": "administration",
+   "field": "example",
+   "from": "She hoped she could be promoted to ajob in the administration.",
+   "to": "She hoped she could be promoted to a job in the administration."
+  },
+  {
+   "book": 5,
+   "id": "22-5",
+   "word": "cholesterol",
+   "field": "example",
+   "from": "When people have too much cholesterol, they are ata high risk for heart problems.",
+   "to": "When people have too much cholesterol, they are at a high risk for heart problems."
+  },
+  {
+   "book": 5,
+   "id": "22-9",
+   "word": "eliminate",
+   "field": "example",
+   "from": "Wearing a seatbelt eliminates some of the dangers ofdriving a car.",
+   "to": "Wearing a seatbelt eliminates some of the dangers of driving a car."
+  },
+  {
+   "book": 5,
+   "id": "22-11",
+   "word": "ethics",
+   "field": "example",
+   "from": "The act of stealing certainly doesn’ tgo against some people’s ethics.",
+   "to": "The act of stealing certainly doesn’t go against some people’s ethics."
+  },
+  {
+   "book": 5,
+   "id": "22-13",
+   "word": "framework",
+   "field": "example",
+   "from": "His ideas fit into the framework ofa successful business plan.",
+   "to": "His ideas fit into the framework of a successful business plan."
+  },
+  {
+   "book": 5,
+   "id": "22-16",
+   "word": "minimize",
+   "field": "definition",
+   "from": "To minimize means to reduce something to the lo we st possible level.",
+   "to": "To minimize means to reduce something to the lowest possible level."
+  },
+  {
+   "book": 5,
+   "id": "22-16",
+   "word": "minimize",
+   "field": "example",
+   "from": "I checked my homework twice to minimize er ro rs I might have made.",
+   "to": "I checked my homework twice to minimize errors I might have made."
+  },
+  {
+   "book": 5,
+   "id": "23-2",
+   "word": "atom",
+   "field": "example",
+   "from": "A molecule consists ofa com bi nation of two or more atoms.",
+   "to": "A molecule consists of a combination of two or more atoms."
+  },
+  {
+   "book": 5,
+   "id": "23-18",
+   "word": "spectrum",
+   "field": "definition",
+   "from": "The spectrum is the full range of color ran gi ng from red to violet.",
+   "to": "The spectrum is the full range of color ranging from red to violet."
+  },
+  {
+   "book": 5,
+   "id": "24-9",
+   "word": "hygienic",
+   "field": "example",
+   "from": "Mysister works very hard to keep her entire home as hygienic as possible.",
+   "to": "My sister works very hard to keep her entire home as hygienic as possible."
+  },
+  {
+   "book": 5,
+   "id": "24-11",
+   "word": "lease",
+   "field": "definition",
+   "from": "Ca — To lease means to rent property, usually an apartment or land.",
+   "to": "To lease means to rent property, usually an apartment or land."
+  },
+  {
+   "book": 5,
+   "id": "25-10",
+   "word": "nasty",
+   "field": "example",
+   "from": "The rotten apple lefta nasty taste inside her mouth.",
+   "to": "The rotten apple left a nasty taste inside her mouth."
+  },
+  {
+   "book": 5,
+   "id": "25-20",
+   "word": "welfare",
+   "field": "example",
+   "from": "Having plenty of clean water is necessary for the welfare ofpeople.",
+   "to": "Having plenty of clean water is necessary for the welfare of people."
+  },
+  {
+   "book": 5,
+   "id": "26-4",
+   "word": "globe",
+   "field": "definition",
+   "from": "The globe re fe rs to the Earth.",
+   "to": "The globe refers to the Earth."
+  },
+  {
+   "book": 5,
+   "id": "26-4",
+   "word": "globe",
+   "field": "example",
+   "from": "Water co ve rs most of the globe.",
+   "to": "Water covers most of the globe."
+  },
+  {
+   "book": 5,
+   "id": "26-8",
+   "word": "inward",
+   "field": "example",
+   "from": "She had an inward feeling ofguilt when she lied to her mother.",
+   "to": "She had an inward feeling of guilt when she lied to her mother."
+  },
+  {
+   "book": 5,
+   "id": "26-20",
+   "word": "supernatural",
+   "field": "example",
+   "from": "The dragon had supernatural po we rs such as flying and breathing fire.",
+   "to": "The dragon had supernatural powers such as flying and breathing fire."
+  },
+  {
+   "book": 5,
+   "id": "27-4",
+   "word": "dynamic",
+   "field": "example",
+   "from": "The new, dynamic employee came up with a good way tojuggle his work load.",
+   "to": "The new, dynamic employee came up with a good way to juggle his work load."
+  },
+  {
+   "book": 5,
+   "id": "27-11",
+   "word": "respective",
+   "field": "definition",
+   "from": "When things are respective, they re late separately to each person just mentioned.",
+   "to": "When things are respective, they relate separately to each person just mentioned."
+  },
+  {
+   "book": 5,
+   "id": "27-12",
+   "word": "revive",
+   "field": "definition",
+   "from": "To revive someone or something means to re store health or life to them.",
+   "to": "To revive someone or something means to restore health or life to them."
+  },
+  {
+   "book": 5,
+   "id": "27-12",
+   "word": "revive",
+   "field": "example",
+   "from": "She revived the feeling of warm th in her leg by rubbing itsoftly.",
+   "to": "She revived the feeling of warmth in her leg by rubbing it softly."
+  },
+  {
+   "book": 5,
+   "id": "27-15",
+   "word": "substitute",
+   "field": "example",
+   "from": "When I ran out of ju ice, I had to substitute water to drink in the morning.",
+   "to": "When I ran out of juice, I had to substitute water to drink in the morning."
+  },
+  {
+   "book": 5,
+   "id": "27-19",
+   "word": "transition",
+   "field": "example",
+   "from": "The weather gets cold er during the transition from summer to autumn.",
+   "to": "The weather gets colder during the transition from summer to autumn."
+  },
+  {
+   "book": 5,
+   "id": "27-20",
+   "word": "transplant",
+   "field": "definition",
+   "from": "A transplant is an operation in which a damaged part of one’s body is re placed.",
+   "to": "A transplant is an operation in which a damaged part of one’s body is replaced."
+  },
+  {
+   "book": 5,
+   "id": "28-3",
+   "word": "autobiography",
+   "field": "example",
+   "from": "I read an autobiography about my favorite entertain er.",
+   "to": "I read an autobiography about my favorite entertainer."
+  },
+  {
+   "book": 5,
+   "id": "29-1",
+   "word": "antique",
+   "field": "example",
+   "from": "My grand mother’s antique rocking chair is worth a lot ofmoney.",
+   "to": "My grand mother’s antique rocking chair is worth a lot of money."
+  },
+  {
+   "book": 5,
+   "id": "29-2",
+   "word": "applicant",
+   "field": "example",
+   "from": "Lots of applicants came into the store when thejob position became available.",
+   "to": "Lots of applicants came into the store when the job position became available."
+  },
+  {
+   "book": 5,
+   "id": "29-18",
+   "word": "register",
+   "field": "example",
+   "from": "Ata wedding there is register for all of the guests to sign.",
+   "to": "At a wedding there is register for all of the guests to sign."
+  },
+  {
+   "book": 5,
+   "id": "30-8",
+   "word": "hybrid",
+   "field": "definition",
+   "from": "A hybrid is a mix tu re of different things or styles.",
+   "to": "A hybrid is a mixture of different things or styles."
+  },
+  {
+   "book": 5,
+   "id": "30-8",
+   "word": "hybrid",
+   "field": "example",
+   "from": "In Greek mythology, a centaur is a hybrid ofa man and a horse.",
+   "to": "In Greek mythology, a centaur is a hybrid of a man and a horse."
+  },
+  {
+   "book": 5,
+   "id": "30-17",
+   "word": "sociable",
+   "field": "example",
+   "from": "Many ofmy good friends are sociable, but I am shy.",
+   "to": "Many of my good friends are sociable, but I am shy."
+  },
+  {
+   "book": 5,
+   "id": "30-19",
+   "word": "tow",
+   "field": "example",
+   "from": "The truck was towing a trail er behind it.",
+   "to": "The truck was towing a trailer behind it."
+  },
+  {
+   "book": 6,
+   "id": "1-13",
+   "word": "mariner",
+   "field": "example",
+   "from": "The old mariner used his te le scope to find the shore.",
+   "to": "The old mariner used his telescope to find the shore."
+  },
+  {
+   "book": 6,
+   "id": "2-1",
+   "word": "arduous",
+   "field": "example",
+   "from": "The explore rs began their arduous hike up the steep mountain.",
+   "to": "The explorers began their arduous hike up the steep mountain."
+  },
+  {
+   "book": 6,
+   "id": "2-17",
+   "word": "shovel",
+   "field": "definition",
+   "from": "A shovel is a tool with a long hand le that is used for dig gi ng.",
+   "to": "A shovel is a tool with a long handle that is used for digging."
+  },
+  {
+   "book": 6,
+   "id": "3-18",
+   "word": "vanity",
+   "field": "definition",
+   "from": "Vanity is excess i ve pride or love of one’s own appearance or things one has done.",
+   "to": "Vanity is excessive pride or love of one’s own appearance or things one has done."
+  },
+  {
+   "book": 6,
+   "id": "5-4",
+   "word": "char",
+   "field": "example",
+   "from": "While Frank went inside to get the must a rd, he accidentally charred the hot dogs.",
+   "to": "While Frank went inside to get the mustard, he accidentally charred the hot dogs."
+  },
+  {
+   "book": 6,
+   "id": "5-8",
+   "word": "ensue",
+   "field": "example",
+   "from": "After a few minutes of lightening, th under ensued.",
+   "to": "After a few minutes of lightening, thunder ensued."
+  },
+  {
+   "book": 6,
+   "id": "5-13",
+   "word": "relay",
+   "field": "definition",
+   "from": "A relay is a race in which teams of runners or swim me rs race against each other.",
+   "to": "A relay is a race in which teams of runners or swimmers race against each other."
+  },
+  {
+   "book": 6,
+   "id": "5-17",
+   "word": "sip",
+   "field": "example",
+   "from": "Liza relaxed on the beach, sip pi ng fruit juice through a straw.",
+   "to": "Liza relaxed on the beach, sipping fruit juice through a straw."
+  },
+  {
+   "book": 6,
+   "id": "6-9",
+   "word": "fictitious",
+   "field": "example",
+   "from": "The a uthor said that the characters in her book were completely fictitious.",
+   "to": "The author said that the characters in her book were completely fictitious."
+  },
+  {
+   "book": 6,
+   "id": "6-13",
+   "word": "plunge",
+   "field": "example",
+   "from": "The water in the pool was very cold, but the boy plunged in any way.",
+   "to": "The water in the pool was very cold, but the boy plunged in anyway."
+  },
+  {
+   "book": 6,
+   "id": "6-19",
+   "word": "verify",
+   "field": "example",
+   "from": "Ju li an called the movie theater to verify that the movie started at nine.",
+   "to": "Julian called the movie theater to verify that the movie started at nine."
+  },
+  {
+   "book": 6,
+   "id": "7-9",
+   "word": "dusk",
+   "field": "definition",
+   "from": "Dusk is the time in the evening when it be gi ns to get dark.",
+   "to": "Dusk is the time in the evening when it begins to get dark."
+  },
+  {
+   "book": 6,
+   "id": "8-13",
+   "word": "premium",
+   "field": "definition",
+   "from": "A premium is a pay me nt that is higher than average.",
+   "to": "A premium is a payment that is higher than average."
+  },
+  {
+   "book": 6,
+   "id": "8-18",
+   "word": "tram",
+   "field": "definition",
+   "from": "A tram is a vehicle like a street car that runs on elect ri city above ground.",
+   "to": "A tram is a vehicle like a street car that runs on electricity above ground."
+  },
+  {
+   "book": 6,
+   "id": "9-9",
+   "word": "magnify",
+   "field": "example",
+   "from": "Astronomers use te le scopes to magnify far-away stars.",
+   "to": "Astronomers use telescopes to magnify far-away stars."
+  },
+  {
+   "book": 6,
+   "id": "9-11",
+   "word": "microbe",
+   "field": "example",
+   "from": "The first step in cu ring a disease is finding the microbe that causes the disease.",
+   "to": "The first step in curing a disease is finding the microbe that causes the disease."
+  },
+  {
+   "book": 6,
+   "id": "11-3",
+   "word": "civilian",
+   "field": "example",
+   "from": "It was To dd’s job to keep civilians from entering the army facility.",
+   "to": "It was Todd’s job to keep civilians from entering the army facility."
+  },
+  {
+   "book": 6,
+   "id": "12-15",
+   "word": "reckless",
+   "field": "example",
+   "from": "The reckless driver posed a th re at to everyone else on the road.",
+   "to": "The reckless driver posed a threat to everyone else on the road."
+  },
+  {
+   "book": 6,
+   "id": "13-1",
+   "word": "certify",
+   "field": "example",
+   "from": "The photograph on her passport certified that she was in deed Jolene Sawyer.",
+   "to": "The photograph on her passport certified that she was indeed Jolene Sawyer."
+  },
+  {
+   "book": 6,
+   "id": "13-2",
+   "word": "collaborate",
+   "field": "example",
+   "from": "When they collaborated, they managed to finish their ch ores early.",
+   "to": "When they collaborated, they managed to finish their chores early."
+  },
+  {
+   "book": 6,
+   "id": "13-11",
+   "word": "intolerable",
+   "field": "example",
+   "from": "The weather was so intolerable that I had to put on my war me st clothes.",
+   "to": "The weather was so intolerable that I had to put on my warmest clothes."
+  },
+  {
+   "book": 6,
+   "id": "13-16",
+   "word": "rash",
+   "field": "definition",
+   "from": "A rash is an infected area of the skin with redness, bumps, it chi ng, or dryness.",
+   "to": "A rash is an infected area of the skin with redness, bumps, itching, or dryness."
+  },
+  {
+   "book": 6,
+   "id": "13-18",
+   "word": "smallpox",
+   "field": "definition",
+   "from": "Smallpox is a disease that causes tiny bumps on the skin and high fe ve rs.",
+   "to": "Smallpox is a disease that causes tiny bumps on the skin and high fevers."
+  },
+  {
+   "book": 6,
+   "id": "13-19",
+   "word": "transmit",
+   "field": "example",
+   "from": "The radio tower transmits a signal to all the radios in a 20-kilometer ra di us.",
+   "to": "The radio tower transmits a signal to all the radios in a 20-kilometer radius."
+  },
+  {
+   "book": 6,
+   "id": "14-4",
+   "word": "cot",
+   "field": "definition",
+   "from": "A cot is a small po rt able bed.",
+   "to": "A cot is a small portable bed."
+  },
+  {
+   "book": 6,
+   "id": "15-10",
+   "word": "manifest",
+   "field": "example",
+   "from": "The ho li day season manifested joy in the children.",
+   "to": "The holiday season manifested joy in the children."
+  },
+  {
+   "book": 6,
+   "id": "16-5",
+   "word": "clumsy",
+   "field": "definition",
+   "from": "If someone is clumsy, then they are awkward in hand li ng things.",
+   "to": "If someone is clumsy, then they are awkward in handling things."
+  },
+  {
+   "book": 6,
+   "id": "16-6",
+   "word": "collide",
+   "field": "example",
+   "from": "The two cars collided with each other because their drive rs were not careful.",
+   "to": "The two cars collided with each other because their drivers were not careful."
+  },
+  {
+   "book": 6,
+   "id": "16-7",
+   "word": "culprit",
+   "field": "example",
+   "from": "The police were still se arching for the culprit from the robbery.",
+   "to": "The police were still searching for the culprit from the robbery."
+  },
+  {
+   "book": 6,
+   "id": "16-10",
+   "word": "mob",
+   "field": "example",
+   "from": "The co pier was destroyed by a mob of angry workers.",
+   "to": "The copier was destroyed by a mob of angry workers."
+  },
+  {
+   "book": 6,
+   "id": "16-19",
+   "word": "underestimate",
+   "field": "example",
+   "from": "Ne lost the game because we underestimated the other team’s skill.",
+   "to": "We lost the game because we underestimated the other team’s skill."
+  },
+  {
+   "book": 6,
+   "id": "17-3",
+   "word": "defect",
+   "field": "example",
+   "from": "All these bottles have a defect and must be sent back to the wa re house.",
+   "to": "All these bottles have a defect and must be sent back to the warehouse."
+  },
+  {
+   "book": 6,
+   "id": "17-6",
+   "word": "electromagnetic",
+   "field": "definition",
+   "from": "If something is electromagnetic, it is related to elect ri city and magnetic fields.",
+   "to": "If something is electromagnetic, it is related to electricity and magnetic fields."
+  },
+  {
+   "book": 6,
+   "id": "17-13",
+   "word": "meteorological",
+   "field": "example",
+   "from": "The th under storm was so large that it became a great meteorological event.",
+   "to": "The thunderstorm was so large that it became a great meteorological event."
+  },
+  {
+   "book": 6,
+   "id": "17-20",
+   "word": "tenacious",
+   "field": "example",
+   "from": "I’m sure that he ’ll finish that difficult sale. He is very tenacious.",
+   "to": "I’m sure that he’ll finish that difficult sale. He is very tenacious."
+  },
+  {
+   "book": 6,
+   "id": "18-6",
+   "word": "cove",
+   "field": "definition",
+   "from": "A cove is a part of land where it curves in wa rd around the sea.",
+   "to": "A cove is a part of land where it curves inward around the sea."
+  },
+  {
+   "book": 6,
+   "id": "18-10",
+   "word": "hearty",
+   "field": "example",
+   "from": "The grandmother ended her story with a hearty laugh that pleased hergrandchild.",
+   "to": "The grandmother ended her story with a hearty laugh that pleased her grandchild."
+  },
+  {
+   "book": 6,
+   "id": "18-11",
+   "word": "hospitable",
+   "field": "definition",
+   "from": "If someone is hospitable, they are friendly to strange rs.",
+   "to": "If someone is hospitable, they are friendly to strangers."
+  },
+  {
+   "book": 6,
+   "id": "19-19",
+   "word": "session",
+   "field": "example",
+   "from": "Every three months the manage rs met in a session to discuss regional sales.",
+   "to": "Every three months the managers met in a session to discuss regional sales."
+  },
+  {
+   "book": 6,
+   "id": "20-7",
+   "word": "fro",
+   "field": "definition",
+   "from": "If something moves to and fro, it moves back wa rd and forward or side to side.",
+   "to": "If something moves to and fro, it moves backward and forward or side to side."
+  },
+  {
+   "book": 6,
+   "id": "21-13",
+   "word": "outburst",
+   "field": "example",
+   "from": "There was an outburst of cheers when the come di an took the stage.",
+   "to": "There was an outburst of cheers when the comedian took the stage."
+  },
+  {
+   "book": 6,
+   "id": "23-12",
+   "word": "glacial",
+   "field": "example",
+   "from": "Penguins th ri ve in the glacial regions of Antarctica.",
+   "to": "Penguins thrive in the glacial regions of Antarctica."
+  },
+  {
+   "book": 6,
+   "id": "24-2",
+   "word": "conversion",
+   "field": "example",
+   "from": "The city discussed the conversion of the parking lot into a sk ate board park.",
+   "to": "The city discussed the conversion of the parking lot into a skateboard park."
+  },
+  {
+   "book": 6,
+   "id": "25-7",
+   "word": "inventive",
+   "field": "example",
+   "from": "The inventive student built a robot to help her with her ch ores.",
+   "to": "The inventive student built a robot to help her with her chores."
+  },
+  {
+   "book": 6,
+   "id": "25-10",
+   "word": "metropolitan",
+   "field": "example",
+   "from": "All of the metropolitan excite me nt of New York City made Rufus nervous.",
+   "to": "All of the metropolitan excitement of New York City made Rufus nervous."
+  },
+  {
+   "book": 6,
+   "id": "25-15",
+   "word": "sensory",
+   "field": "example",
+   "from": "Iris and Eric preferred the sensory th ri ll of watching movies in the theater.",
+   "to": "Iris and Eric preferred the sensory thrill of watching movies in the theater."
+  },
+  {
+   "book": 6,
+   "id": "25-20",
+   "word": "vine",
+   "field": "definition",
+   "from": "A vine is a plant that has long, twisting stems and climbs up wa rd.",
+   "to": "A vine is a plant that has long, twisting stems and climbs upward."
+  },
+  {
+   "book": 6,
+   "id": "27-2",
+   "word": "ancestry",
+   "field": "example",
+   "from": "M/estudied our ancestry and found out that we are related to royalty.",
+   "to": "We studied our ancestry and found out that we are related to royalty."
+  },
+  {
+   "book": 6,
+   "id": "27-17",
+   "word": "sodium",
+   "field": "example",
+   "from": "Sodium and ch lo ride combine to make table salt.",
+   "to": "Sodium and chloride combine to make table salt."
+  },
+  {
+   "book": 6,
+   "id": "28-5",
+   "word": "casualty",
+   "field": "definition",
+   "from": "A casualty is a person killed or in ju red in a war or an accident.",
+   "to": "A casualty is a person killed or injured in a war or an accident."
+  },
+  {
+   "book": 6,
+   "id": "28-6",
+   "word": "erect",
+   "field": "example",
+   "from": "The king erected two to we rs on the north and south sides of his castle.",
+   "to": "The king erected two towers on the north and south sides of his castle."
+  },
+  {
+   "book": 6,
+   "id": "28-9",
+   "word": "heighten",
+   "field": "example",
+   "from": "The pleasant music heightened their enjoy me nt of the wonderful dinner.",
+   "to": "The pleasant music heightened their enjoyment of the wonderful dinner."
+  },
+  {
+   "book": 6,
+   "id": "28-10",
+   "word": "hospitality",
+   "field": "definition",
+   "from": "Hospitality is friendly behavior and entertain me nt given to guests or strange rs.",
+   "to": "Hospitality is friendly behavior and entertainment given to guests or strangers."
+  },
+  {
+   "book": 6,
+   "id": "30-7",
+   "word": "delta",
+   "field": "definition",
+   "from": "A delta is flat area where a river splits into smaller ri ve rs that flow into the sea.",
+   "to": "A delta is flat area where a river splits into smaller rivers that flow into the sea."
+  },
+  {
+   "book": 6,
+   "id": "30-14",
+   "word": "liberal",
+   "field": "example",
+   "from": "My grandparents a ren’t as liberal as my parents.",
+   "to": "My grandparents aren’t as liberal as my parents."
+  }
+ ],
+ "formsAdd": [
+  {
+   "book": 6,
+   "id": "5-17",
+   "word": "sip",
+   "add": [
+    "sipping"
+   ],
+   "why": "Câu ví dụ đã sửa 'sip pi ng' thành 'sipping'; dạng này phải có trong forms để app tìm thấy từ trong câu."
+  }
+ ]
+}

@@ -239,6 +239,13 @@
       w_next: 'ôn lại sau {when}',
       toast_known: 'Đã đánh dấu “{word}” là đã biết. Sẽ kiểm tra lại sau khoảng {when}.',
       toast_known_undo: 'Đã hoàn tác.',
+      parts_summary: '{done}/{total} phần đã xong',
+      parts_rule: 'Một phần được tính là xong khi một lượt đạt từ {pct}% trở lên. “Đã xong” không có nghĩa là “đã thuộc”: các từ vẫn sẽ đến hạn ôn.',
+      part_done: 'Đã xong',
+      part_next: 'Tiếp theo',
+      part_done_toast: '✓ Đã xong: {part}',
+      part_all_done: '🎉 Bạn đã làm xong mọi phần của {unit}! Các từ vẫn sẽ quay lại ôn đúng lúc.',
+      unit_parts_aria: '{done} trên {total} phần đã xong',
       q_slow_note: 'Đúng nhưng hơi chậm nên từ sẽ được ôn lại sớm hơn một chút.',
       ret_title: 'Tỷ lệ nhớ thực tế',
       ret_none: 'Chưa đủ dữ liệu (cần ≥ {need} lượt ôn từ đã học; hiện có {n}).',
@@ -269,6 +276,23 @@
       del_profile_ok: 'Xóa',
       ce_toobig: 'Dữ liệu vượt giới hạn đồng bộ cloud (~1 MB). Dữ liệu vẫn an toàn trên máy này; hãy xóa hồ sơ không dùng hoặc xuất file sao lưu. Cloud tạm ngừng cập nhật.',
       cloud_size: 'Dữ liệu đồng bộ: {kb}/{max} KB',
+      ql_family_pos: 'Chọn dạng từ theo loại từ',
+      ql_colloc_choice: 'Hoàn thành cụm từ đi kèm',
+      q_family_prompt: 'Từ nào là dạng {pos} của “{word}”?',
+      q_colloc_prompt: 'Chọn từ hoàn thành cụm từ (chọn dạng từ gốc)',
+      pos_noun: 'danh từ',
+      pos_verb: 'động từ',
+      pos_adj: 'tính từ',
+      pos_adv: 'trạng từ',
+      en_more: 'Xem thêm về từ này',
+      en_colloc: 'Cụm từ đi kèm',
+      en_syn: 'Đồng nghĩa',
+      en_ant: 'Trái nghĩa',
+      en_family: 'Gia đình từ',
+      en_patterns: 'Mẫu câu',
+      en_contrast: 'Phân biệt',
+      en_senses: 'Nghĩa khác',
+      q_colloc_note: 'Cụm đi kèm với “{word}”: {list}. (Một số từ khác đôi khi cũng ghép được; hãy nhớ các cụm quen thuộc ở đây.)',
       brand_aria: 'Về trang chủ — 4000 Essential English Words',
       hdr_stats_aria: 'Thống kê nhanh',
       hdr_profile_title: 'Tài khoản học đang dùng',
@@ -734,6 +758,13 @@
       w_next: 'next review in {when}',
       toast_known: 'Marked “{word}” as known. It will be re-checked in about {when}.',
       toast_known_undo: 'Undone.',
+      parts_summary: '{done}/{total} parts done',
+      parts_rule: 'A part counts as done once one round scores {pct}% or more. “Done” does not mean “memorised”: the words will still come due for review.',
+      part_done: 'Done',
+      part_next: 'Next',
+      part_done_toast: '✓ Done: {part}',
+      part_all_done: '🎉 You finished every part of {unit}! The words will still come back for review at the right time.',
+      unit_parts_aria: '{done} of {total} parts done',
       q_slow_note: 'Correct, but a bit slow, so this word will come back a little sooner.',
       ret_title: 'Actual retention',
       ret_none: 'Not enough data yet (need ≥ {need} reviews of learned words; you have {n}).',
@@ -764,6 +795,23 @@
       del_profile_ok: 'Delete',
       ce_toobig: 'Your data exceeds the cloud sync limit (~1 MB). It is still safe on this device; delete unused profiles or export a backup. Cloud updates are paused.',
       cloud_size: 'Sync data: {kb}/{max} KB',
+      ql_family_pos: 'Word formation',
+      ql_colloc_choice: 'Complete the collocation',
+      q_family_prompt: 'Which word is the {pos} form of “{word}”?',
+      q_colloc_prompt: 'Choose the word that completes the collocation (base form)',
+      pos_noun: 'noun',
+      pos_verb: 'verb',
+      pos_adj: 'adjective',
+      pos_adv: 'adverb',
+      en_more: 'More about this word',
+      en_colloc: 'Collocations',
+      en_syn: 'Synonyms',
+      en_ant: 'Antonyms',
+      en_family: 'Word family',
+      en_patterns: 'Patterns',
+      en_contrast: 'Compare',
+      en_senses: 'Other meanings',
+      q_colloc_note: 'Collocations with “{word}”: {list}. (Other words can sometimes fit too; remember the common phrases listed here.)',
       brand_aria: 'Back to home — 4000 Essential English Words',
       hdr_stats_aria: 'Quick stats',
       hdr_profile_title: 'Active learner account',
@@ -1128,6 +1176,11 @@
   const WORDS_PER_UNIT = 20;
   const PRACTICE_LEN = 10;
   const UNIT_TEST_PASS = 80;
+  // Các "phần" của một unit: tích khi một lượt đạt ngưỡng chính xác. Học thẻ và Unit Test được suy ra từ dữ liệu sẵn có.
+  const PART_PASS_ACC = 90;          // % chính xác tối thiểu của một lượt quiz/luyện tập để tính là xong
+  const PART_MIN_QUESTIONS = 5;      // lượt quá ngắn (vd. 1/1 đúng) không tính
+  const PART_BITS = { story: 1, quiz: 2, typing: 4, dictation: 8, story_cloze: 16, cloze_t: 32, unscramble: 64, write: 128 };
+  const PART_ORDER = ['learn', 'story', 'quiz', 'typing', 'dictation', 'story_cloze', 'cloze_t', 'unscramble', 'write', 'test'];   // thứ tự gợi ý (không khóa)
 
   /* Các dạng câu hỏi, theo mức tư duy:
        Nhớ      : w2d, d2w, listen (nhận diện) · t_vi, t_def, dictation (tự gõ từ)
@@ -1137,14 +1190,14 @@
   const QUIZ_LEVEL = {
     w2d: 'Nhớ', d2w: 'Nhớ', listen: 'Nhớ', t_vi: 'Nhớ', t_def: 'Nhớ', dictation: 'Nhớ',
     cloze: 'Hiểu', story_cloze: 'Hiểu',
-    cloze_t: 'Vận dụng', unscramble: 'Vận dụng', write: 'Vận dụng', form_choice: 'Vận dụng'
+    cloze_t: 'Vận dụng', unscramble: 'Vận dụng', write: 'Vận dụng', form_choice: 'Vận dụng', family_pos: 'Vận dụng', colloc_choice: 'Vận dụng'
   };
   const LEVEL_KEY = { 'Nhớ': 'lvl_recall', 'Hiểu': 'lvl_understand', 'Vận dụng': 'lvl_apply' };
   const levelLabel = (lv) => t(LEVEL_KEY[lv] || lv);
   // XP mỗi câu đúng: tự gõ/viết khó hơn nên thưởng nhiều hơn
   const QUIZ_XP = {
     w2d: 15, d2w: 15, listen: 15, cloze: 15, story_cloze: 15,
-    t_vi: 20, t_def: 20, dictation: 20, cloze_t: 20, unscramble: 20, write: 25, form_choice: 18
+    t_vi: 20, t_def: 20, dictation: 20, cloze_t: 20, unscramble: 20, write: 25, form_choice: 18, family_pos: 18, colloc_choice: 18
   };
   // Dạng bắt buộc người học tự tạo câu trả lời (được tính là "production" cho Leitner)
   const STRONG_TYPES = new Set(['t_vi', 't_def', 'dictation', 'cloze_t', 'unscramble', 'write']);
@@ -1230,7 +1283,7 @@
      3. DỮ LIỆU
      ======================================================================== */
   const BOOKS = [
-    { id: 'book1', label: 'Book 1', file: 'data-book1.js' },
+    { id: 'book1', label: 'Book 1', file: 'data-book1.js', enrich: 'data-enrich-book1.js' },
     { id: 'book2', label: 'Book 2', file: 'data-book2.js' },
     { id: 'book3', label: 'Book 3', file: 'data-book3.js' },
     { id: 'book4', label: 'Book 4', file: 'data-book4.js' },
@@ -1263,7 +1316,7 @@
   }
 
   /** Nạp file dữ liệu của một sách (script đăng ký vào window.VOCAB_BOOKS[id]) */
-  function loadBookData(id) {
+  function loadBookScript(id) {
     const reg = window.VOCAB_BOOKS || {};
     if (reg[id]) return Promise.resolve(reg[id]);
     if (bookLoads[id]) return bookLoads[id];
@@ -1279,6 +1332,122 @@
       document.head.appendChild(el);
     });
     return bookLoads[id];
+  }
+
+  /* ---- Dữ liệu làm giàu (tùy chọn): collocations, đồng/trái nghĩa, gia đình từ… — xem docs/DATA_SCHEMA.md ---- */
+  const enrichLoads = {};
+  const ENRICH_TIMEOUT_MS = 4000;
+  function loadEnrichment(id) {
+    const file = bookInfo(id).enrich;
+    if (!file) return Promise.resolve(null);
+    const reg = (window.VOCAB_ENRICH = window.VOCAB_ENRICH || {});
+    if (reg[id]) return Promise.resolve(reg[id]);
+    if (enrichLoads[id]) return enrichLoads[id];
+    enrichLoads[id] = new Promise((resolve) => {           // file này tùy chọn: lỗi hay treo mạng KHÔNG được làm chậm/hỏng việc học
+      const el = document.createElement('script');
+      let done = false;
+      const finish = (v, failed) => { if (done) return; done = true; clearTimeout(timer); if (failed) delete enrichLoads[id]; resolve(v); };
+      const timer = setTimeout(() => finish(null, true), ENRICH_TIMEOUT_MS);   // quá hạn: học tiếp không có phần làm giàu (lần mở sau sẽ dùng nếu đã tải xong)
+      el.src = file;
+      el.async = true;
+      el.onload = () => finish(reg[id] || null, false);
+      el.onerror = () => finish(null, true);
+      document.head.appendChild(el);
+    });
+    return enrichLoads[id];
+  }
+  function loadBookData(id) {
+    return loadBookScript(id).then((d) => loadEnrichment(id).then((map) => { applyEnrichment(d, map); return d; }));
+  }
+
+  // Làm sạch một mục làm giàu: chỉ giữ trường đúng kiểu/độ dài (dữ liệu hỏng không được làm vỡ giao diện)
+  function cleanEnrichment(e) {
+    if (!e || typeof e !== 'object') return null;
+    const str = (x, max) => (typeof x === 'string' && x.trim() && x.trim().length <= max ? x.trim() : null);
+    const list = (arr, max, fn) => { if (!Array.isArray(arr)) return null; const r = arr.slice(0, max).map(fn).filter(Boolean); return r.length ? r : null; };
+    const POS = ['n.', 'v.', 'adj.', 'adv.', 'prep.', 'pron.', 'conj.', 'interj.'];
+    const out = {};
+    const col = list(e.collocations, 8, (c) => {
+      const o = typeof c === 'string' ? { p: c } : c;
+      const p = o && str(o.p, 60);
+      if (!p) return null;
+      const r = { p };
+      const ex = o.ex && str(o.ex, 200); if (ex) r.ex = ex;
+      const vi = o.vi && str(o.vi, 80); if (vi) r.vi = vi;
+      return r;
+    });
+    if (col) out.collocations = col;
+    const syn = list(e.syn, 8, (x) => str(x, 40)); if (syn) out.syn = syn;
+    const ant = list(e.ant, 6, (x) => str(x, 40)); if (ant) out.ant = ant;
+    const fam = list(e.family, 8, (m) => (m && str(m.w, 40) && POS.includes(m.pos) ? { w: m.w.trim(), pos: m.pos } : null)); if (fam) out.family = fam;
+    const pat = list(e.patterns, 5, (x) => str(x, 80)); if (pat) out.patterns = pat;
+    const sen = list(e.senses, 4, (x) => (x && str(x.def, 200) && str(x.ex, 200) && POS.includes(x.pos) ? Object.assign({ pos: x.pos, def: x.def.trim(), ex: x.ex.trim() }, str(x.vi, 80) ? { vi: x.vi.trim() } : {}) : null)); if (sen) out.senses = sen;
+    const con = list(e.contrast, 4, (x) => (x && str(x.with, 40) && str(x.note, 200) ? { with: x.with.trim(), note: x.note.trim() } : null)); if (con) out.contrast = con;
+    return Object.keys(out).length ? out : null;
+  }
+  function applyEnrichment(book, map) {
+    if (!book || !map) return 0;
+    let n = 0;
+    book.units.forEach((u) => u.words.forEach((w) => {
+      const c = map[w.id] ? cleanEnrichment(map[w.id]) : null;
+      if (c) { Object.assign(w, c); n += 1; }
+    }));
+    return n;
+  }
+
+  // Dữ liệu cho phần "Xem thêm về từ này" trên mặt sau flashcard (nghĩa tiếng Việt chỉ hiện ở giao diện tiếng Việt)
+  function enrichmentSections(w, lang) {
+    const en = lang === 'en';
+    const out = [];
+    if (w.collocations && w.collocations.length) out.push({ key: 'en_colloc', kind: 'list', items: w.collocations.map((c) => ({ text: c.p, sub: c.ex || '', gloss: en ? '' : (c.vi || '') })) });
+    if (w.syn && w.syn.length) out.push({ key: 'en_syn', kind: 'chips', items: w.syn.map((x) => ({ text: x })) });
+    if (w.ant && w.ant.length) out.push({ key: 'en_ant', kind: 'chips', items: w.ant.map((x) => ({ text: x })) });
+    if (w.family && w.family.length) out.push({ key: 'en_family', kind: 'chips', items: w.family.map((m) => ({ text: m.w + ' (' + m.pos + ')' })) });
+    if (w.patterns && w.patterns.length) out.push({ key: 'en_patterns', kind: 'list', items: w.patterns.map((x) => ({ text: x })) });
+    if (w.contrast && w.contrast.length) out.push({ key: 'en_contrast', kind: 'list', items: w.contrast.map((c) => ({ text: c.with, sub: c.note })) });
+    if (w.senses && w.senses.length) out.push({ key: 'en_senses', kind: 'list', items: w.senses.map((x) => ({ text: '(' + x.pos + ') ' + x.def, sub: x.ex, gloss: en ? '' : (x.vi || '') })) });
+    return out;
+  }
+  function renderEnrichment(container, w) {
+    const secs = enrichmentSections(w, currentLang());
+    container.replaceChildren();
+    container.hidden = secs.length === 0;
+    if (!secs.length) return;
+    const det = document.createElement('details');
+    det.className = 'fc-more';
+    const sum = document.createElement('summary');
+    sum.textContent = t('en_more');
+    det.appendChild(sum);
+    secs.forEach((sec) => {
+      const box = document.createElement('div');
+      box.className = 'fc-sec';
+      const label = document.createElement('p');
+      label.className = 'fc-label';
+      label.textContent = t(sec.key);
+      box.appendChild(label);
+      // Dấu phẩy / xuống dòng nằm ngay trong nội dung, KHÔNG phụ thuộc CSS (tránh chữ dính liền khi CSS chưa áp dụng)
+      let wrap;
+      if (sec.kind === 'chips') {
+        wrap = document.createElement('p');
+        wrap.className = 'fc-line';
+        wrap.textContent = sec.items.map((it) => it.text).join(', ');
+      } else {
+        wrap = document.createElement('ul');
+        wrap.className = 'fc-list';
+        sec.items.forEach((it) => {
+          const el = document.createElement('li');
+          const main = document.createElement('span');
+          main.className = 'fc-item';
+          main.textContent = it.text + (it.gloss ? ' · ' + it.gloss : '');
+          el.appendChild(main);
+          if (it.sub) { const sb = document.createElement('div'); sb.className = 'fc-sub'; sb.textContent = it.sub; el.appendChild(sb); }
+          wrap.appendChild(el);
+        });
+      }
+      box.appendChild(wrap);
+      det.appendChild(box);
+    });
+    container.appendChild(det);
   }
 
   /** Đồng bộ: dùng dữ liệu sách đã nạp (trả false nếu chưa có) */
@@ -1316,7 +1485,7 @@
   function emptyUser() {
     return {
       xp: 0, level: 1, streak: 0, lastStudyDate: null, totalWordsMastered: 0,
-      completedUnits: [], unitTests: {},
+      completedUnits: [], unitTests: {}, unitParts: {},
       recentAccuracies: [], // 5 phiên gần nhất (0–100), dùng cho học thích ứng
       history: {} // { 'YYYY-MM-DD': [số lượt ôn từ đã học, số lần nhớ đúng] } — để vẽ tỷ lệ nhớ thực tế
     };
@@ -1361,12 +1530,12 @@
     };
   }
 
-  function emptySlice() { return { progress: {}, completedUnits: [], unitTests: {} }; }
+  function emptySlice() { return { progress: {}, completedUnits: [], unitTests: {}, unitParts: {} }; }
 
   function sanitizeSlice(raw) {
     raw = raw && typeof raw === 'object' ? raw : {};
-    const u = sanitizeUser({ unitTests: raw.unitTests, completedUnits: raw.completedUnits });
-    return { progress: sanitizeProgressMap(raw.progress), completedUnits: u.completedUnits, unitTests: u.unitTests };
+    const u = sanitizeUser({ unitTests: raw.unitTests, completedUnits: raw.completedUnits, unitParts: raw.unitParts });
+    return { progress: sanitizeProgressMap(raw.progress), completedUnits: u.completedUnits, unitTests: u.unitTests, unitParts: u.unitParts };
   }
 
   /** Mọi sách của một hồ sơ (sách đang học nằm ở p.progress/p.user, các sách khác ở p.shelf) */
@@ -1376,7 +1545,8 @@
     out[p.book || DEFAULT_BOOK] = {
       progress: p.progress || {},
       completedUnits: (p.user && p.user.completedUnits) || [],
-      unitTests: (p.user && p.user.unitTests) || {}
+      unitTests: (p.user && p.user.unitTests) || {},
+      unitParts: (p.user && p.user.unitParts) || {}
     };
     return out;
   }
@@ -1435,6 +1605,12 @@
         };
       });
     }
+    const unitParts = {};
+    if (u.unitParts && typeof u.unitParts === 'object') {
+      Object.entries(u.unitParts).forEach(([id, bits]) => {
+        if (/^\d+$/.test(id) && Number.isInteger(bits) && bits > 0) unitParts[id] = bits & 255;   // chỉ giữ các bit hợp lệ
+      });
+    }
     const xp = Math.max(0, num(u.xp, 0));
     const recentAccuracies = Array.isArray(u.recentAccuracies)
       ? u.recentAccuracies.map((x) => clamp(Math.round(num(x, 0)), 0, 100)).slice(-5)
@@ -1455,6 +1631,7 @@
       totalWordsMastered: 0, // recalculated below
       completedUnits: Array.isArray(u.completedUnits) ? u.completedUnits.filter(Number.isInteger) : [],
       unitTests,
+      unitParts,
       recentAccuracies,
       history
     };
@@ -1710,12 +1887,13 @@
     writeStateIntoStore();
     const p = store.profiles[store.activeProfileId];
     p.shelf = p.shelf || {};
-    p.shelf[p.book || DEFAULT_BOOK] = { progress: p.progress, completedUnits: p.user.completedUnits, unitTests: p.user.unitTests };
+    p.shelf[p.book || DEFAULT_BOOK] = { progress: p.progress, completedUnits: p.user.completedUnits, unitTests: p.user.unitTests, unitParts: p.user.unitParts || {} };
     const sl = p.shelf[id] || emptySlice();
     delete p.shelf[id];
     p.progress = sl.progress;
     p.user.completedUnits = sl.completedUnits;
     p.user.unitTests = sl.unitTests;
+    p.user.unitParts = sl.unitParts || {};
     p.book = id;
     applyActiveToState();
     save();
@@ -1977,7 +2155,7 @@
     pushTimer: null,
     lastSyncedAt: 0
   };
-  const APP_VERSION = '3.5.1'; // Giai đoạn 1–3: FSRS+, dashboard, weak words, adaptive, reminders, polish
+  const APP_VERSION = '3.7.0'; // Giai đoạn 1–3: FSRS+, dashboard, weak words, adaptive, reminders, polish
 
   function cloudConfigured() {
     const c = window.FIREBASE_CONFIG || {};
@@ -2137,6 +2315,13 @@
     return out;
   }
 
+  // Cờ "phần đã xong" chỉ có thể bật lên, nên gộp bằng phép OR từng bit (không bao giờ xung đột)
+  function mergeUnitParts(a, b) {
+    const out = { ...(a || {}) };
+    Object.entries(b || {}).forEach(([id, bits]) => { out[id] = ((out[id] || 0) | bits) & 255; });
+    return out;
+  }
+
   function mergeUnitTests(a, b) {
     const out = { ...(a || {}) };
     Object.entries(b || {}).forEach(([id, t]) => {
@@ -2163,12 +2348,14 @@
     });
     const done = new Set();
     let tests = {};
+    let parts = {};
     [[a, aFresh], [b, bFresh]].forEach(([sl, fresh]) => {
       if (!fresh) return;
       (sl.completedUnits || []).forEach((u) => done.add(u));
       tests = mergeUnitTests(tests, sl.unitTests);
+      parts = mergeUnitParts(parts, sl.unitParts);
     });
-    return { progress, completedUnits: Array.from(done), unitTests: tests };
+    return { progress, completedUnits: Array.from(done), unitTests: tests, unitParts: parts };
   }
 
   function mergeCloudStore(localStore, remote) {
@@ -2214,7 +2401,7 @@
       let shared;
       if (resetAt > 0) shared = lFresh && rFresh ? mergeShared(lu, ru) : (lFresh ? lu : ru);
       else shared = mergeShared(lu, ru);
-      const user = { ...shared, completedUnits: act.completedUnits, unitTests: act.unitTests };
+      const user = { ...shared, completedUnits: act.completedUnits, unitTests: act.unitTests, unitParts: act.unitParts || {} };
 
       out.profiles[id] = {
         ...lp,
@@ -3527,6 +3714,16 @@
         $('.unit-card__test', card).hidden = false;
         $('.unit-card__test-score', card).textContent = test.best;
       }
+      if (unit) {
+        const ps = unitPartsStatus(unit, state.progress, state.user);
+        if (ps.done > 0) {
+          const chip = $('.unit-card__parts', card);
+          chip.hidden = false;
+          chip.textContent = '✓ ' + ps.done + '/' + ps.total;
+          chip.setAttribute('aria-label', t('unit_parts_aria', { done: ps.done, total: ps.total }));
+          chip.classList.toggle('is-all', ps.done === ps.total);
+        }
+      }
       if (status === 'placeholder') $('.unit-card__lock', card).hidden = false;
       frag.appendChild(card);
       shown++;
@@ -3616,6 +3813,64 @@
     listEl.replaceChildren(frag);
   }
 
+  /* ---- Các phần của unit: tích đã xong, gợi ý bước tiếp theo ---- */
+  function unitPartsStatus(unit, progress, user) {
+    const bits = (user.unitParts && user.unitParts[unit.id]) || 0;
+    const tst = user.unitTests && user.unitTests[unit.id];
+    const done = {
+      learn: unit.words.length > 0 && unit.words.every((w) => !!progress[w.id]),   // đã gặp cả unit
+      test: !!(tst && tst.passed)
+    };
+    Object.keys(PART_BITS).forEach((k) => { done[k] = (bits & PART_BITS[k]) !== 0; });
+    const items = PART_ORDER.map((key) => ({ key, done: !!done[key] }));
+    const first = items.find((i) => !i.done);
+    return { items, done: items.filter((i) => i.done).length, total: items.length, next: first ? first.key : null };
+  }
+  // Một lượt quiz/luyện tập của unit đạt ngưỡng thì trả về bit của phần tương ứng (0 nếu không tính)
+  function partBitForSession(session, accuracy) {
+    if (!session || session.mode !== 'quiz' || session.unitId == null || accuracy < PART_PASS_ACC) return 0;
+    if (session.kind === 'quiz' && !session.review) return PART_BITS.quiz;
+    if (session.kind === 'practice' && PART_BITS[session.ptype]) return PART_BITS[session.ptype];
+    return 0;
+  }
+  function markUnitPart(user, unitId, bit) {
+    const parts = user.unitParts || (user.unitParts = {});
+    const before = parts[unitId] || 0;
+    if ((before & bit) === bit) return false;
+    parts[unitId] = (before | bit) & 255;
+    return true;
+  }
+  function partLabel(key) {
+    const map = { learn: 'hub_flashcard', story: 'hub_story', quiz: 'hub_quiz', typing: 'pl_typing', dictation: 'pl_dictation', story_cloze: 'pl_story_cloze', cloze_t: 'pl_cloze_t', unscramble: 'pl_unscramble', write: 'pl_write', test: 'lbl_unit_test' };
+    return t(map[key]);
+  }
+  function renderUnitParts(root, unit) {
+    const st = unitPartsStatus(unit, state.progress, state.user);
+    st.items.forEach((it) => {
+      const el = root.querySelector('[data-part="' + it.key + '"]');
+      if (!el) return;
+      const mode = it.done ? 'done' : (it.key === st.next ? 'next' : 'todo');
+      el.classList.toggle('is-done', mode === 'done');
+      el.classList.toggle('is-next', mode === 'next');
+      el.setAttribute('data-part-state', mode);
+      let badge = el.querySelector('.part-badge');
+      if (!badge) { badge = document.createElement('span'); badge.className = 'part-badge'; el.appendChild(badge); }
+      badge.textContent = mode === 'done' ? '✓ ' + t('part_done') : (mode === 'next' ? t('part_next') : '');
+      badge.hidden = mode === 'todo';
+    });
+    const sum = root.querySelector('#unit-parts-summary');
+    if (sum) sum.textContent = t('parts_summary', { done: st.done, total: st.total });
+    const rule = root.querySelector('#unit-parts-rule');
+    if (rule) rule.textContent = t('parts_rule', { pct: PART_PASS_ACC });
+    return st;
+  }
+  // Thông báo một lần khi vừa hoàn thành mọi phần của unit
+  function announceAllParts(unit, before) {
+    if (!unit || !before) return;
+    const after = unitPartsStatus(unit, state.progress, state.user);
+    if (after.done === after.total && before.done < before.total) toast(t('part_all_done', { unit: unit.title }), 'success');
+  }
+
   function renderUnitHub() {
     const unit = unitsById.get(app.unitId);
     const st = unitStats(unit);
@@ -3632,6 +3887,7 @@
       ? t('test_status_done', { r: test.passed ? t('test_passed') : t('test_not_passed'), best: test.best, n: test.attempts })
       : t('test_status_none', { pass: UNIT_TEST_PASS, xp: XP.TEST_PASS });
     byId('unit-test-card').dataset.passed = test && test.passed ? 'true' : 'false';
+    renderUnitParts(byId('screen-unit'), unit);
     renderWordRows(byId('unit-word-list'), unit.words);
   }
 
@@ -3997,6 +4253,7 @@
     byId('fc-definition').textContent = w.definition;
     byId('fc-vi').textContent = viOf(w);
     byId('fc-vi').hidden = !viOf(w);
+    renderEnrichment(byId('fc-extra'), w);
     // Câu ví dụ của sách đứng đầu, tiếp theo là các câu bổ sung
     byId('fc-more-list').replaceChildren(
       ...[w.example].concat(extraExamples(w)).map((s) => buildExampleLine(w, s))
@@ -4172,6 +4429,9 @@
     else if (box === 2) pool = ['cloze', 'story_cloze', 'w2d', 'listen'];   // hiểu trong ngữ cảnh
     else if (box === 3) pool = ['t_vi', 'cloze', 'story_cloze', 'form_choice', 'dictation'];  // bắt đầu tự gõ
     else pool = ['t_def', 'cloze_t', 'dictation', 'unscramble', 'form_choice', 't_vi'];    // vững: gõ và vận dụng
+    // Dạng bài dùng dữ liệu làm giàu chỉ vào danh sách khi từ có dữ liệu (tránh làm lệch tỷ lệ các dạng khác)
+    if (box >= 3 && Array.isArray(word.collocations) && word.collocations.length) pool.push('colloc_choice');
+    if (box >= 4 && Array.isArray(word.family) && word.family.length) pool.push('family_pos');
     if (!synth) pool = pool.filter((t) => !NEEDS_SPEECH.has(t));
     return pool[(i + box) % pool.length];
   }
@@ -4208,7 +4468,7 @@
 
   // Chọn 3 từ gây nhiễu "đáng ngờ": cùng từ loại, chính tả/độ dài gần, cùng chữ cái đầu,
   // ưu tiên từ người học đã gặp (từ chưa học làm đáp án sai thì không công bằng). Có chút ngẫu nhiên để đa dạng.
-  function pickDistractors(word) {
+  function rankDistractors(word, n) {
     const lw = word.word.toLowerCase();
     const scored = allWords.filter((w) => w.id !== word.id).map((w) => {
       const lo = w.word.toLowerCase();
@@ -4225,8 +4485,9 @@
       return { w, sc };
     });
     scored.sort((a, b) => b.sc - a.sc);
-    return scored.slice(0, 3).map((x) => x.w);
+    return scored.slice(0, n).map((x) => x.w);
   }
+  function pickDistractors(word) { return rankDistractors(word, 3); }
 
   /* ---- Tiện ích cho các dạng câu hỏi ---- */
 
@@ -4270,6 +4531,47 @@
     const others = shuffle(all.filter((x) => x !== correct)).slice(0, 3);
     const cap = answer[0] !== answer[0].toLowerCase();
     return shuffle([correct].concat(others)).map((x) => ({ text: cap ? x[0].toUpperCase() + x.slice(1) : x, correct: x === correct }));
+  }
+
+  // "Word formation": chọn dạng {danh từ|động từ|tính từ|trạng từ} của từ — dựa trên `family` (đáp án chắc chắn theo dữ liệu)
+  const FAMILY_POS_KEYS = { 'n.': 'pos_noun', 'v.': 'pos_verb', 'adj.': 'pos_adj', 'adv.': 'pos_adv' };
+  function buildFamilyPos(word, pool) {
+    const nrm = (x) => String(x).trim().toLowerCase();
+    const fam = (word.family || []).filter((m) => FAMILY_POS_KEYS[m.pos] && nrm(m.w) !== nrm(word.word));
+    const counts = {};
+    fam.forEach((m) => { counts[m.pos] = (counts[m.pos] || 0) + 1; });
+    // đích: loại từ khác loại từ của từ gốc và là DUY NHẤT trong gia đình (không mơ hồ)
+    const targets = fam.filter((m) => m.pos !== word.pos && counts[m.pos] === 1);
+    if (!targets.length) return null;
+    const tgt = targets[Math.floor(Math.random() * targets.length)];
+    const taken = new Set([nrm(word.word), nrm(tgt.w)]);
+    const own = fam.filter((m) => m !== tgt && m.pos !== tgt.pos && !taken.has(nrm(m.w))).map((m) => m.w);
+    const others = [];
+    pool.forEach((o) => { if (o.id !== word.id) (o.family || []).forEach((m) => { if (FAMILY_POS_KEYS[m.pos]) others.push(m.w); }); });
+    const dist = [];
+    shuffle(own).concat(shuffle(others)).forEach((x) => { const k = nrm(x); if (dist.length < 3 && !taken.has(k)) { taken.add(k); dist.push(x); } });
+    if (dist.length < 2) return null;
+    const options = shuffle([{ text: tgt.w, correct: true }].concat(dist.map((x) => ({ text: x, correct: false }))));
+    return { target: tgt, posKey: FAMILY_POS_KEYS[tgt.pos], options };
+  }
+
+  // "Complete the collocation": cụm đi kèm với từ mục tiêu bị che; loại các đáp án nhiễu có thể cũng đúng
+  function buildCollocData(word, ranked) {
+    const re = formsRegex(word, 'i');
+    const nrm = (x) => String(x).trim().toLowerCase();
+    const blank = (phrase, w) => phrase.replace(formsRegex(w, 'i'), '___').toLowerCase().replace(/\s+/g, ' ').trim();
+    const usable = (word.collocations || []).map((c) => c.p).filter((p) => re.test(p)).filter((p) => {
+      const parts = splitAtWord(word, p);
+      return parts && (parts.before + ' ' + parts.after).trim().split(/\s+/).filter(Boolean).length >= 3;   // cần ≥ 3 từ ngữ cảnh để giảm khả năng có đáp án nhiễu cũng đúng ("get ___" thì không dùng)
+    });
+    if (!usable.length) return null;
+    const pick = rotateSentence(word, usable, 4);
+    const parts = splitAtWord(word, pick);
+    const key = blank(pick, word);
+    const bad = new Set([].concat(word.syn || [], word.ant || [], (word.family || []).map((m) => m.w)).map(nrm));
+    const cands = ranked.filter((d) => d.id !== word.id && !bad.has(nrm(d.word)) && !(d.collocations || []).some((c) => blank(c.p, d) === key));
+    if (cands.length < 3) return null;
+    return { parts, options: shuffle([word].concat(cands.slice(0, 3))) };
   }
 
   // Một từ khác cùng Unit để câu hỏi "dùng cả hai từ" (ưu tiên từ đã gặp)
@@ -4351,7 +4653,7 @@
 
   // Nếu một dạng không dựng được (thiếu dữ liệu, thiếu Speech Synthesis) thì hạ xuống dạng gần nhất
   const TYPE_FALLBACK = {
-    story_cloze: 'cloze', form_choice: 'cloze', unscramble: 'cloze_t', cloze_t: 't_def', t_vi: 't_def',
+    story_cloze: 'cloze', form_choice: 'cloze', family_pos: 'form_choice', colloc_choice: 'cloze', unscramble: 'cloze_t', cloze_t: 't_def', t_vi: 't_def',
     listen: 'w2d', dictation: 't_def', write: 'cloze_t', t_def: 'd2w', cloze: 'd2w'
   };
 
@@ -4400,6 +4702,22 @@
           cloze: fparts,
           options: fopts.map((o) => ({ text: o.text, correct: o.correct, word }))
         });
+      }
+
+      case 'family_pos': {
+        const fq = buildFamilyPos(word, allWords.filter((x) => x.family));
+        if (!fq) return null;
+        return Object.assign(base, {
+          prompt: t('q_family_prompt', { pos: t(fq.posKey), word: word.word }),
+          sub: pos,
+          options: fq.options.map((o) => ({ text: o.text, correct: o.correct, word }))
+        });
+      }
+
+      case 'colloc_choice': {
+        const cd = buildCollocData(word, rankDistractors(word, 14));
+        if (!cd) return null;
+        return Object.assign(base, { prompt: t('q_colloc_prompt'), sub: pos, cloze: cd.parts, options: cd.options.map(asWord) });
       }
 
       case 'story_cloze': {
@@ -4998,6 +5316,7 @@
     const parts = [];
     if (note) parts.push(note);
     if (slow) parts.push(t('q_slow_note'));
+    if (q.type === 'colloc_choice' && q.word.collocations) parts.push(t('q_colloc_note', { word: q.word.word, list: q.word.collocations.slice(0, 4).map((c) => c.p).join(' · ') }));
     if (!correct && (q.kind === 'type' || q.kind === 'order')) parts.push(t('q_answer', { a: q.answer }));
     parts.push(t('q_detail', { word: w.word, ipa: w.ipa, pos: w.pos, def: w.definition, ex: w.example }) + (viOf(w) ? t('q_detail_vi', { vi: viOf(w) }) : ''));
     byId('quiz-feedback-detail').textContent = parts.join(' ');
@@ -5030,6 +5349,9 @@
 
     byId('story-unit-title').textContent = unit.title;
     byId('story-title').textContent = unit.storyTitle;
+    const storyBefore = unitPartsStatus(unit, state.progress, state.user);
+    if (markUnitPart(state.user, unitId, PART_BITS.story)) save();
+    announceAllParts(unit, storyBefore);
 
     // Regex gộp mọi dạng của mọi từ mục tiêu; map dạng → từ để biết từ nào được bấm
     const formMap = new Map();
@@ -5166,6 +5488,8 @@
     clearQuickTimer();
     const accuracy = total ? Math.round((correct / total) * 100) : 0;
     const isTest = mode === 'quiz' && session.kind === 'test';
+    const partsUnit = session.unitId != null && unitsById.has(session.unitId) ? unitsById.get(session.unitId) : null;
+    const partsBefore = partsUnit ? unitPartsStatus(partsUnit, state.progress, state.user) : null;
     const testResult = isTest ? recordUnitTest(session.unitId, accuracy) : null;
     const gained = state.user.xp - session.startXp;
 
@@ -5174,6 +5498,16 @@
       recordSessionAccuracy(accuracy);
       save();
     }
+    // Tích phần "đã xong" của unit khi lượt này đạt ngưỡng chính xác
+    if (!isTest && total >= PART_MIN_QUESTIONS) {
+      const bit = partBitForSession(Object.assign({ mode }, session), accuracy);
+      if (bit && markUnitPart(state.user, session.unitId, bit)) {
+        save();
+        const key = Object.keys(PART_BITS).find((k) => PART_BITS[k] === bit);
+        toast(t('part_done_toast', { part: partLabel(key) }), 'success');
+      }
+    }
+    announceAllParts(partsUnit, partsBefore);
 
     let title;
     let subtitle;
@@ -5717,6 +6051,7 @@
         if (!ut[id] || t.best > ut[id].best) ut[id] = t;
       });
       state.user.unitTests = ut;
+      state.user.unitParts = mergeUnitParts(state.user.unitParts, parsed.state.user.unitParts);
       state.user.totalWordsMastered = countMastered();
     }
     const p = store.profiles[store.activeProfileId];
@@ -6161,7 +6496,8 @@
       return;
     }
 
-    // Lật thẻ flashcard
+    // Lật thẻ flashcard (bấm vào phần "Xem thêm" thì không lật để đọc cho thoải mái)
+    if (t.closest('.fc-extra')) return;
     if (t.closest('#flashcard')) { flipCard(); return; }
 
     // Từ trong bài sắp xếp câu
@@ -6199,7 +6535,7 @@
     const onButton = !!e.target.closest('button');
 
     if (app.screen === 'flashcard') {
-      if ((e.key === ' ' || e.key === 'Enter') && !onButton) { e.preventDefault(); flipCard(); }
+      if ((e.key === ' ' || e.key === 'Enter') && !onButton && !e.target.closest('.fc-extra')) { e.preventDefault(); flipCard(); }
       else if (e.key === '1' || e.key === 'ArrowLeft') { e.preventDefault(); answerFlashcard(1); }
       else if (e.key === '2') { e.preventDefault(); answerFlashcard(2); }
       else if (e.key === '3' || e.key === 'ArrowRight') { e.preventDefault(); answerFlashcard(3); }

@@ -1,5 +1,5 @@
 /* 4000 Essential English Words — Service Worker */
-const CACHE_NAME = 'eew-v18';
+const CACHE_NAME = 'eew-v23';
 const CORE = [
   './',
   './index.html',
@@ -11,6 +11,7 @@ const CORE = [
   './data-book4.js',
   './data-book5.js',
   './data-book6.js',
+  './data-enrich-book1.js',
   './manifest.webmanifest',
   './icon-72.png',
   './icon-96.png',

@@ -2155,3 +2155,23 @@ kbd {
 
 /* Tham số FSRS tùy chỉnh */
 textarea.fsrs-w { min-height: 4.5em; resize: vertical; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+
+/* Mặt sau flashcard: "Xem thêm về từ này" (collocations, đồng/trái nghĩa, gia đình từ…) */
+.flashcard__face--back { overflow-y: auto; }
+.fc-extra { margin-top: 10px; text-align: left; }
+.fc-more > summary { cursor: pointer; font-weight: 700; font-size: 0.9rem; color: var(--text-soft); padding: 6px 0; }
+.fc-sec { margin-top: 8px; }
+.fc-list { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.fc-item { font-weight: 600; }
+.fc-sub { color: var(--text-soft); font-weight: 400; font-size: 0.88rem; }
+.fc-line { margin: 4px 0 0; }
+
+/* Các phần của unit: đã xong / tiếp theo (không chỉ dựa vào màu: có dấu ✓ và chữ) */
+.mode-card.is-done, .practice-btn.is-done, .test-card.is-done { border-color: var(--good); background: var(--good-soft); }
+.mode-card.is-next, .practice-btn.is-next, .test-card.is-next { outline: 2px dashed var(--text-soft); outline-offset: 2px; }
+.part-badge { display: inline-block; margin-top: 6px; font-size: 0.78rem; font-weight: 800; }
+.is-done .part-badge { color: var(--good); }
+.is-next .part-badge { color: var(--text); }
+.unit-parts-line { margin: 6px 0 0; }
+.unit-card__parts { font-size: 0.82rem; font-weight: 800; color: var(--good); }
+.unit-card__parts.is-all { padding: 1px 8px; border-radius: 999px; background: var(--good-soft); }

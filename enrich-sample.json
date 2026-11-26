@@ -1,0 +1,25 @@
+{
+  "_comment": "CHỈ DÙNG CHO KIỂM THỬ lược đồ v2 (3 từ mẫu). Đây không phải dữ liệu thật của app và chưa được biên tập viên duyệt.",
+  "1-1": {
+    "collocations": [{ "p": "afraid of the dark", "ex": "Many children are afraid of the dark." }, { "p": "be afraid to ask" }],
+    "syn": ["scared", "frightened"],
+    "ant": ["brave", "unafraid"],
+    "family": [{ "w": "fear", "pos": "n." }, { "w": "fear", "pos": "v." }, { "w": "fearful", "pos": "adj." }],
+    "patterns": ["be afraid of + noun / V-ing", "be afraid to + verb"]
+  },
+  "1-2": {
+    "collocations": [{ "p": "agree with someone" }, { "p": "agree on a plan" }, { "p": "agree to a request" }],
+    "syn": ["concur"],
+    "ant": ["disagree"],
+    "family": [{ "w": "agreement", "pos": "n." }, { "w": "disagree", "pos": "v." }],
+    "patterns": ["agree with + person", "agree to + verb"],
+    "contrast": [{ "with": "accept", "note": "Agree means to share an opinion; accept means to receive something willingly." }]
+  },
+  "1-3": {
+    "collocations": [{ "p": "angry at someone" }, { "p": "get angry" }],
+    "syn": ["mad", "furious"],
+    "ant": ["calm"],
+    "family": [{ "w": "anger", "pos": "n." }, { "w": "angrily", "pos": "adv." }],
+    "senses": [{ "pos": "adj.", "def": "Feeling strong displeasure.", "vi": "giận dữ", "ex": "He was angry about the delay." }]
+  }
+}

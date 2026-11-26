@@ -1,0 +1,33 @@
+// Chất lượng và tính toàn vẹn của dữ liệu 6 sách. Ngưỡng ghi chú "nợ dữ liệu" đã biết để bắt hồi quy.
+const { loadBooks } = require('./helpers');
+const books = loadBooks();
+let ok = true;
+const check = (n, c, i = '') => { console.log((c ? 'PASS ' : 'FAIL ') + n + (i ? ' — ' + i : '')); if (!c) ok = false; };
+const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const re = (w) => new RegExp('\\b(' + [w.word, ...(w.forms || [])].map(esc).join('|') + ')\\b', 'i');
+const sents = (w) => [w.example, ...(w.examples || [])].filter(Boolean);
+
+check('6 books', books.length === 6);
+check('each book has 30 units of 20 words', books.every((b) => b.units.length === 30 && b.units.every((u) => u.words.length === 20)));
+const words = books.flatMap((b, bi) => b.units.flatMap((u) => u.words.map((w) => ({ ...w, _b: bi + 1, _u: u.id }))));
+check('3600 words in total', words.length === 3600, String(words.length));
+check('word ids are unique inside each book', books.every((b) => { const ids = b.units.flatMap((u) => u.words.map((w) => w.id)); return new Set(ids).size === ids.length; }));
+const req = ['word', 'ipa', 'pos', 'definition', 'vi', 'example'];
+const bad = words.filter((w) => req.some((k) => !String(w[k] || '').trim()));
+check('every word has word/ipa/pos/definition/vi/example', bad.length === 0, bad.slice(0, 3).map((w) => w.word).join(','));
+check('every IPA is wrapped in slashes', words.every((w) => /^\/.+\/$/.test(w.ipa)));
+const noUsable = words.filter((w) => !sents(w).some((s) => re(w).test(s)));
+check('at most 3 words lack a sentence containing the target (known: 1)', noUsable.length <= 3, noUsable.map((w) => w.word).join(','));
+const poorSent = words.filter((w) => new Set(sents(w).map((s) => s.trim().toLowerCase())).size < 2);
+check('every word has >= 2 distinct sentences', poorSent.length === 0, poorSent.map((w) => w.word).join(','));
+const dupInside = words.filter((w) => new Set(sents(w).map((s) => s.trim().toLowerCase())).size !== sents(w).length);
+check('duplicate sentences inside a word are limited (known data debt: 4; app de-duplicates at runtime)', dupInside.length <= 6, dupInside.map((w) => w.word).join(','));
+const heads = {}; words.forEach((w) => { const k = w.word.toLowerCase(); heads[k] = (heads[k] || 0) + 1; });
+const repeated = Object.entries(heads).filter(([, n]) => n > 1);
+check('repeated headwords across books are limited (known: 9)', repeated.length <= 12, repeated.map(([k]) => k).join(','));
+const stories = books.flatMap((b) => b.units);
+check('every unit has a story title and story', stories.every((u) => u.storyTitle && u.story));
+const cov = stories.map((u) => { const text = Array.isArray(u.story) ? u.story.join(' ') : String(u.story); return u.words.filter((w) => re(w).test(text)).length / u.words.length; });
+check('story covers >= 80% of its target words in every unit', Math.min(...cov) >= 0.8, 'min=' + Math.min(...cov).toFixed(2));
+check('every story is a reasonable length (150-500 words)', stories.every((u) => { const n = (Array.isArray(u.story) ? u.story.join(' ') : String(u.story)).split(/\s+/).length; return n >= 150 && n <= 500; }));
+console.log(ok ? 'ALL PASS' : 'SOME FAILED'); process.exitCode = ok ? 0 : 1;
